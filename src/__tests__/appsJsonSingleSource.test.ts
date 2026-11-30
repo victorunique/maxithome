@@ -86,6 +86,34 @@ describe('apps.json schema and content validation', () => {
     expect(skyScape.screenshots).toContain('/screenshots/sky-scape-2.jpg');
   });
 
+  it('should contain one Metronome entry with valid metadata and local assets', () => {
+    const apps = JSON.parse(fs.readFileSync(publicAppsJson, 'utf8'));
+    const entries = apps.filter((app: { id: string }) => app.id === 'metronome');
+    expect(entries).toHaveLength(1);
+    const metronome = entries[0];
+    expect(metronome.name).toBe('Metronome');
+    expect(metronome.subdomain).toBe('https://metronome.maxithome.com/');
+    expect(metronome.featured).toBe(true);
+    expect(metronome.new).toBe(true);
+    expect(metronome.createdAt).toBe('2026-11-30');
+    expect(metronome.updatedAt).toBe('2026-11-30');
+    expect(metronome.tags).toEqual({
+      type: ['Tool', 'Learning'],
+      skills: ['Focus', 'Attention'],
+      difficulty: ['Beginner', 'Intermediate', 'Advanced'],
+      age: ['8+', '12+', 'Adult', 'Senior Friendly'],
+    });
+    expect(metronome.icon).toBe('/icons/metronome.svg');
+    expect(metronome.screenshots).toEqual([
+      '/screenshots/metronome-1.png',
+      '/screenshots/metronome-2.png',
+      '/screenshots/metronome-3.png',
+    ]);
+    [metronome.icon, ...metronome.screenshots].forEach((asset: string) => {
+      expect(fs.statSync(path.join(rootDir, 'public', asset)).size).toBeGreaterThan(0);
+    });
+  });
+
   it('should contain the talkdrill app with correct metadata', () => {
     const apps = JSON.parse(fs.readFileSync(publicAppsJson, 'utf8'));
     const talkdrill = apps.find((app: any) => app.id === 'talkdrill');

@@ -346,5 +346,29 @@
       "difficulty": ["Beginner"],
       "age": ["Adult"]
     }
+  },
+  {
+    "id": "metronome",
+    "name": "Metronome",
+    "subdomain": "https://metronome.maxithome.com/",
+    "icon": "/icons/metronome.svg",
+    "shortDescription": "Find your rhythm with a free visual metronome, Tap tempo, custom beat patterns, and two-track polyrhythms.",
+    "longDescription": "Metronome is a free, responsive rhythm practice tool for phones, tablets, and desktops. Set a tempo from 20 to 300 BPM using the rotary dial, direct number entry, or Tap tempo. Customise time signatures and cycle each beat through Accent, Normal, Soft, and Mute to shape your practice. No account or subscription is required.\n\nExplore ten rhythm patterns, including triplets, dotted rhythms, offbeats, and triplets with rests, alongside ten sounds and colour or pendulum displays. Polyrhythm mode combines two tracks in ratios such as 3:2, with independent sounds, volumes, mute controls, and pulse levels. Your settings stay in the current browser. Keep the page visible while practising: playback stops when you leave the page.",
+    "howToUse": "1. Set your tempo from 20 to 300 BPM with the rotary dial, the number field, or the plus and minus buttons. For Tap tempo, tap four times with the music.\n2. Choose a time signature and rhythm pattern. Tap each beat block to cycle through Accent, Normal, Soft, and Mute.\n3. Pick a sound and volume, choose Colour or Pendulum in Display, then press Start to practise. Press Stop when finished and keep the page visible during playback.\n4. Switch to Polyrhythm to practise two rhythms together, such as 3:2. Adjust each track's sound, volume, and pulse levels; BPM follows Track A and both tracks share the same cycle.\n5. Return in the same browser to reuse your saved settings, or open Settings to change the theme and keyboard shortcuts.",
+    "screenshots": [
+      "/screenshots/metronome-1.png",
+      "/screenshots/metronome-2.png",
+      "/screenshots/metronome-3.png"
+    ],
+    "featured": true,
+    "new": true,
+    "createdAt": "2026-11-30",
+    "updatedAt": "2026-11-30",
+    "tags": {
+      "type": ["Tool", "Learning"],
+      "skills": ["Focus", "Attention"],
+      "difficulty": ["Beginner", "Intermediate", "Advanced"],
+      "age": ["8+", "12+", "Adult", "Senior Friendly"]
+    }
   }
 ]

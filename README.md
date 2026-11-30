@@ -92,7 +92,17 @@ uv run python /Users/victorxu/.gemini/config/skills/webapp-testing/scripts/with_
 
 # Run Party Nest directory card, detail page, and screenshot carousel test
 uv run python /Users/victorxu/.gemini/config/skills/webapp-testing/scripts/with_server.py --server "npm run dev" --port 5173 -- uv run python src/__tests__/e2e_party_nest_test.py
+
+# Run Metronome search, filters, bookmarks, detail page, and screenshot carousel test
+uv run python /Users/victorxu/.gemini/config/skills/webapp-testing/scripts/with_server.py --server "npm run dev" --port 5173 -- uv run python src/__tests__/e2e_metronome_test.py
 ```
+
+The Metronome entry links to https://metronome.maxithome.com/ and describes V1.1.
+Its three screenshots were captured from the live product on 2026-11-30: desktop
+metronome, desktop 3:2 polyrhythm, and mobile landscape tempo controls. The SVG
+catalog asset reuses the product favicon; directory cards use the Lucide Metronome
+icon. The E2E test checks desktop/mobile layouts in light and dark themes. To test
+a production preview, set `BASE_URL` to the preview server URL.
 
 ---
 

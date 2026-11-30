@@ -215,7 +215,13 @@ export const AppDetailView: React.FC<AppDetailViewProps> = ({
                 </div>
                 <div className="flex items-center space-x-2">
                   <Calendar className="w-4 h-4 text-warm-muted-light dark:text-warm-muted-dark" />
-                  <span className="text-warm-muted-light dark:text-warm-muted-dark">Last Updated: July 2026</span>
+                  <span className="text-warm-muted-light dark:text-warm-muted-dark">
+                    Last Updated: {new Date(app.updatedAt).toLocaleDateString('en-GB', {
+                      month: 'long',
+                      year: 'numeric',
+                      timeZone: 'UTC',
+                    })}
+                  </span>
                 </div>
                 <div className="pt-2">
                   <span className="text-warm-muted-light dark:text-warm-muted-dark block mb-2">Cognitive Skills Exercised</span>

@@ -52,8 +52,8 @@ describe('AppDetailView Scroll Behavior', () => {
     scrollToMock.mockClear();
   });
 
-  it('scrolls to the top of the page when app detail page is loaded', () => {
-    render(
+  it('scrolls to the top and shows the catalog update date when an app detail page is loaded', () => {
+    const { getByText } = render(
       <HelmetProvider>
         <MemoryRouter initialEntries={['/apps/sudoku']}>
           <Routes>
@@ -73,5 +73,6 @@ describe('AppDetailView Scroll Behavior', () => {
     );
 
     expect(scrollToMock).toHaveBeenCalledWith(0, 0);
+    expect(getByText('Last Updated: May 2026')).toBeDefined();
   });
 });
