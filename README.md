@@ -104,6 +104,13 @@ catalog asset reuses the product favicon; directory cards use the Lucide Metrono
 icon. The E2E test checks desktop/mobile layouts in light and dark themes. To test
 a production preview, set `BASE_URL` to the preview server URL.
 
+The 山河万象 · Land of Endless Stories entry links to https://loes.maxithome.com/
+and includes its GitHub repository, bilingual name, gameplay instructions, and
+three live 1600×900 screenshots captured on 2026-12-03. The catalogue now includes
+a `4+` age filter for Maths Quest's younger pupils. See the
+[app catalogue audit](docs/App-Catalog-Audit.md) for all 17 entries' classifications,
+source evidence, recommendation criteria, and verification limits.
+
 ---
 
 ## 7. Deployment Instructions

@@ -14,11 +14,11 @@
     "featured": true,
     "new": false,
     "createdAt": "2025-01-15",
-    "updatedAt": "2026-03-10",
+    "updatedAt": "2026-12-03",
     "tags": {
       "type": ["Learning", "Tool"],
       "skills": ["Memory", "Language"],
-      "difficulty": ["Beginner", "Intermediate"],
+      "difficulty": ["Beginner", "Intermediate", "Advanced"],
       "age": ["8+", "12+", "Adult", "Senior Friendly"]
     }
   },
@@ -37,12 +37,12 @@
     "featured": true,
     "new": false,
     "createdAt": "2025-03-01",
-    "updatedAt": "2026-07-19",
+    "updatedAt": "2026-12-03",
     "tags": {
       "type": ["Game", "Learning"],
       "skills": ["Mathematics", "Processing Speed"],
       "difficulty": ["Beginner", "Intermediate", "Advanced"],
-      "age": ["8+", "12+"]
+      "age": ["4+", "8+", "12+"]
     }
   },
   {
@@ -61,10 +61,10 @@
     "featured": true,
     "new": true,
     "createdAt": "2025-04-10",
-    "updatedAt": "2026-11-19",
+    "updatedAt": "2026-12-03",
     "tags": {
       "type": ["Game", "Learning"],
-      "skills": ["Logic", "Reasoning", "Executive Function", "Creativity"],
+      "skills": ["Logic", "Reasoning", "Spatial", "Executive Function", "Creativity"],
       "difficulty": ["Beginner", "Intermediate", "Advanced"],
       "age": ["12+", "Adult"]
     }
@@ -84,12 +84,12 @@
     "featured": false,
     "new": false,
     "createdAt": "2025-02-20",
-    "updatedAt": "2026-04-05",
+    "updatedAt": "2026-12-03",
     "tags": {
       "type": ["Game"],
       "skills": ["Focus", "Attention", "Language"],
-      "difficulty": ["Beginner", "Intermediate"],
-      "age": ["8+", "Senior Friendly"]
+      "difficulty": ["Beginner", "Intermediate", "Advanced"],
+      "age": ["8+", "12+", "Adult", "Senior Friendly"]
     }
   },
   {
@@ -107,12 +107,12 @@
     "featured": true,
     "new": false,
     "createdAt": "2024-11-01",
-    "updatedAt": "2026-06-01",
+    "updatedAt": "2026-12-03",
     "tags": {
       "type": ["Game"],
       "skills": ["Logic", "Reasoning"],
-      "difficulty": ["Intermediate", "Advanced"],
-      "age": ["12+", "Adult", "Senior Friendly"]
+      "difficulty": ["Beginner", "Intermediate", "Advanced"],
+      "age": ["8+", "12+", "Adult", "Senior Friendly"]
     }
   },
   {
@@ -130,12 +130,12 @@
     "featured": false,
     "new": false,
     "createdAt": "2024-12-15",
-    "updatedAt": "2025-09-30",
+    "updatedAt": "2026-12-03",
     "tags": {
       "type": ["Game"],
-      "skills": ["Logic", "Executive Function", "Decision Making"],
-      "difficulty": ["Advanced"],
-      "age": ["12+", "Adult"]
+      "skills": ["Logic", "Reasoning", "Spatial", "Executive Function", "Decision Making"],
+      "difficulty": ["Beginner", "Intermediate", "Advanced"],
+      "age": ["8+", "12+", "Adult", "Senior Friendly"]
     }
   },
   {
@@ -153,12 +153,12 @@
     "featured": false,
     "new": false,
     "createdAt": "2025-05-05",
-    "updatedAt": "2026-02-14",
+    "updatedAt": "2026-12-03",
     "tags": {
       "type": ["Game"],
-      "skills": ["Focus", "Attention", "Spatial"],
-      "difficulty": ["Beginner", "Intermediate"],
-      "age": ["8+", "Senior Friendly"]
+      "skills": ["Logic", "Reasoning", "Spatial", "Decision Making"],
+      "difficulty": ["Beginner", "Intermediate", "Advanced"],
+      "age": ["8+", "12+", "Adult", "Senior Friendly"]
     }
   },
   {
@@ -176,12 +176,12 @@
     "featured": false,
     "new": false,
     "createdAt": "2025-06-20",
-    "updatedAt": "2026-04-25",
+    "updatedAt": "2026-12-03",
     "tags": {
       "type": ["Game"],
-      "skills": ["Spatial", "Attention", "Creativity"],
+      "skills": ["Spatial", "Attention", "Reasoning"],
       "difficulty": ["Beginner", "Intermediate"],
-      "age": ["8+", "Senior Friendly"]
+      "age": ["8+", "12+", "Adult", "Senior Friendly"]
     }
   },
   {
@@ -189,8 +189,8 @@
     "name": "Uno",
     "subdomain": "https://victorunique.github.io/uno",
     "icon": "/icons/uno.png",
-    "shortDescription": "Fast-paced card matching fun for everyone.",
-    "longDescription": "Uno is a fast-paced card matching game that exercises visual processing speed, cognitive flexibility, and decision-making. Match cards by color or number, and play action cards strategically to empty your hand before other players.",
+    "shortDescription": "Match colours and numbers, then plan your action cards to outplay the AI.",
+    "longDescription": "Uno is a turn-based card matching game that involves attention, cognitive flexibility, and decision-making. Match cards by color or number, and play action cards strategically to empty your hand before other players.",
     "howToUse": "1. Draw 7 cards to begin. A card is flipped from the draw pile.\n2. Match the top card of the discard pile by color, number, or symbol on your turn.\n3. Use action cards (Skip, Reverse, Draw Two, Wild) to disrupt opponent progress.\n4. Press the 'UNO' button when you have exactly one card left in your hand.",
     "screenshots": [
       "/screenshots/uno-1.png",
@@ -199,12 +199,12 @@
     "featured": false,
     "new": false,
     "createdAt": "2025-07-15",
-    "updatedAt": "2026-01-30",
+    "updatedAt": "2026-12-03",
     "tags": {
       "type": ["Game"],
-      "skills": ["Focus", "Processing Speed", "Decision Making"],
-      "difficulty": ["Beginner"],
-      "age": ["8+", "Senior Friendly"]
+      "skills": ["Attention", "Executive Function", "Decision Making"],
+      "difficulty": ["Beginner", "Intermediate", "Advanced"],
+      "age": ["8+", "12+", "Adult", "Senior Friendly"]
     }
   },
   {
@@ -222,12 +222,12 @@
     "featured": false,
     "new": false,
     "createdAt": "2025-08-01",
-    "updatedAt": "2026-03-18",
+    "updatedAt": "2026-12-03",
     "tags": {
       "type": ["Game"],
-      "skills": ["Spatial", "Attention", "Processing Speed"],
-      "difficulty": ["Beginner", "Intermediate"],
-      "age": ["8+", "Senior Friendly"]
+      "skills": ["Spatial", "Attention", "Reasoning", "Decision Making"],
+      "difficulty": ["Beginner", "Intermediate", "Advanced"],
+      "age": ["8+", "12+", "Adult", "Senior Friendly"]
     }
   },
   {
@@ -245,10 +245,10 @@
     "featured": true,
     "new": true,
     "createdAt": "2026-07-10",
-    "updatedAt": "2026-07-15",
+    "updatedAt": "2026-12-03",
     "tags": {
       "type": ["Game"],
-      "skills": ["Spatial", "Logic", "Creativity", "Decision Making"],
+      "skills": ["Spatial", "Creativity", "Executive Function", "Decision Making"],
       "difficulty": ["Beginner", "Intermediate", "Advanced"],
       "age": ["8+", "12+", "Adult"]
     }
@@ -268,12 +268,12 @@
     "featured": true,
     "new": true,
     "createdAt": "2026-07-18",
-    "updatedAt": "2026-07-18",
+    "updatedAt": "2026-12-03",
     "tags": {
       "type": ["Game"],
       "skills": ["Spatial", "Focus", "Attention", "Decision Making"],
       "difficulty": ["Beginner", "Intermediate", "Advanced"],
-      "age": ["8+", "12+", "Adult", "Senior Friendly"]
+      "age": ["8+", "12+", "Adult"]
     }
   },
   {
@@ -339,10 +339,10 @@
     "featured": true,
     "new": true,
     "createdAt": "2026-11-24",
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-12-03",
     "tags": {
       "type": ["Tool"],
-      "skills": ["Executive Function", "Decision Making"],
+      "skills": ["Executive Function"],
       "difficulty": ["Beginner"],
       "age": ["Adult"]
     }
@@ -369,6 +369,31 @@
       "skills": ["Focus", "Attention"],
       "difficulty": ["Beginner", "Intermediate", "Advanced"],
       "age": ["8+", "12+", "Adult", "Senior Friendly"]
+    }
+  },
+  {
+    "id": "land-of-endless-stories",
+    "name": "山河万象 · Land of Endless Stories",
+    "subdomain": "https://loes.maxithome.com/",
+    "repositoryUrl": "https://github.com/victorunique/land-of-endless-stories",
+    "icon": "/icons/land-of-endless-stories.svg",
+    "shortDescription": "Build settlements and explore a living, Tang-inspired world where people, places, and history persist across colony and adventure modes.",
+    "longDescription": "山河万象 (Land of Endless Stories) is a browser-based world simulation set in a fictional land inspired by Tang-era culture. Generate a seeded landscape, survey its terrain and resources, and establish a settlement. Plan farms, workshops, homes, and waterways while managing supplies, residents, trade, and defence. Survival, injury, and death are part of the simulation.\n\nSwitch from pausable colony management to action-driven adventure in the same persistent world. Travel between settlements, hear rumours, trade, take commissions, and recruit companions; retire your traveller as a resident or return to governing your colony. Browse the Legends chronicle to follow people, settlements, factions, and the history your choices create.\n\nThe interface supports Simplified Chinese and English. Simulation runs locally in your browser, with offline play available after the app and content have finished downloading. Saves stay in the current browser; export backups to keep or move your worlds.",
+    "howToUse": "1. Enter a world seed, choose a world size and climate, then generate the world. Survey map layers and use Find Legal Embark Site to find a starting site.\n2. Choose your starting party and supplies, then confirm the site. Start with the colony tutorial: designate farm and storage zones, place building blueprints, and issue water, farming, and construction jobs.\n3. Unpause to let residents work. Manage resources and labour, inspect map tiles, and pause again to plan your next steps.\n4. Open the dual-mode panel to hand over the colony to autonomous management and enter the same world as a traveller. Use the adventure panel to move, rest, trade, and explore; actions advance time.\n5. Read the Legends chronicle, retire your traveller or take over the colony again, and save regularly. Export a .shanhe-save backup before changing devices or clearing browser data.",
+    "screenshots": [
+      "/screenshots/land-of-endless-stories-1.png",
+      "/screenshots/land-of-endless-stories-2.png",
+      "/screenshots/land-of-endless-stories-3.png"
+    ],
+    "featured": true,
+    "new": true,
+    "createdAt": "2026-12-03",
+    "updatedAt": "2026-12-03",
+    "tags": {
+      "type": ["Game"],
+      "skills": ["Spatial", "Reasoning", "Creativity", "Executive Function", "Decision Making"],
+      "difficulty": ["Intermediate", "Advanced"],
+      "age": ["12+", "Adult"]
     }
   }
 ]

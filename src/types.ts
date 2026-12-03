@@ -16,7 +16,7 @@ export type CognitiveSkill =
 
 export type DifficultyLevel = 'Beginner' | 'Intermediate' | 'Advanced';
 
-export type AgeSuitability = '8+' | '12+' | 'Adult' | 'Senior Friendly';
+export type AgeSuitability = '4+' | '8+' | '12+' | 'Adult' | 'Senior Friendly';
 
 export interface AppTags {
   type: AppType[];
@@ -35,6 +35,7 @@ export interface CognitiveApp {
   howToUse: string;
   screenshots: string[];
   officialWebsite?: string;
+  repositoryUrl?: string;
   featured?: boolean;
   new?: boolean;
   createdAt: string;

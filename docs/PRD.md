@@ -102,7 +102,7 @@ MaxitHome aims to be the **"Product Hunt for Cognitive Training"** by aligning w
     *   **Type:** Tool, Game, Learning, Assessment, Other.
     *   **Cognitive Skill:** Memory, Focus, Attention, Logic, Reasoning, Spatial, Processing Speed, Language, Mathematics, Creativity, Executive Function, Decision Making.
     *   **Difficulty:** Beginner, Intermediate, Advanced.
-    *   **Age Suitability:** 8+, 12+, Adult, Senior Friendly.
+    *   **Age Suitability:** 4+, 8+, 12+, Adult, Senior Friendly. Recommendations can overlap; see [catalogue audit](App-Catalog-Audit.md) for the classification criteria.
 *   **FR-2.3:** Filters must support multi-selection (AND logic between different dimensions, OR logic within a single dimension).
 
 ### 11.3 Detailed Landing Pages

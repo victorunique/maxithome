@@ -209,6 +209,19 @@ export const AppDetailView: React.FC<AppDetailViewProps> = ({
                   <span className="text-warm-muted-light dark:text-warm-muted-dark block mb-1">Developer</span>
                   <span className="font-semibold text-warm-text-light dark:text-warm-text-dark">Victor Xu</span>
                 </div>
+                {app.repositoryUrl && (
+                  <div>
+                    <a
+                      href={app.repositoryUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-2 text-warm-accent-light dark:text-warm-accent-dark hover:underline"
+                    >
+                      GitHub Repository
+                      <ExternalLink className="w-4 h-4" />
+                    </a>
+                  </div>
+                )}
                 <div>
                   <span className="text-warm-muted-light dark:text-warm-muted-dark block mb-1">Infrastructure</span>
                   <span className="font-semibold text-warm-text-light dark:text-warm-text-dark">Independent Subdomain Redirect</span>

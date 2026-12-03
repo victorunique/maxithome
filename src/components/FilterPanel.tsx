@@ -24,7 +24,7 @@ const FILTER_OPTIONS = {
     'Decision Making',
   ],
   difficulty: ['Beginner', 'Intermediate', 'Advanced'],
-  age: ['8+', '12+', 'Adult', 'Senior Friendly'],
+  age: ['4+', '8+', '12+', 'Adult', 'Senior Friendly'],
 };
 
 export const FilterPanel: React.FC<FilterPanelProps> = ({

@@ -39,7 +39,7 @@ describe('apps.json schema and content validation', () => {
       'Executive Function', 'Decision Making'
     ];
     const validDifficulties = ['Beginner', 'Intermediate', 'Advanced'];
-    const validAges = ['8+', '12+', 'Adult', 'Senior Friendly'];
+    const validAges = ['4+', '8+', '12+', 'Adult', 'Senior Friendly'];
 
     apps.forEach((app: any) => {
       expect(app.id).toBeDefined();
@@ -199,7 +199,7 @@ describe('apps.json schema and content validation', () => {
     expect(partyNest.new).toBe(true);
     expect(partyNest.tags.type).toEqual(expect.arrayContaining(['Tool']));
     expect(partyNest.tags.skills).toEqual(
-      expect.arrayContaining(['Executive Function', 'Decision Making'])
+      expect.arrayContaining(['Executive Function'])
     );
     expect(partyNest.tags.difficulty).toEqual(expect.arrayContaining(['Beginner']));
     expect(partyNest.tags.age).toEqual(expect.arrayContaining(['Adult']));
