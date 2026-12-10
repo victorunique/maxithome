@@ -154,9 +154,9 @@ export const AppDetailView: React.FC<AppDetailViewProps> = ({
               )}
 
               {/* FTC Disclaimer adjacent to play buttons */}
-              <p className="text-[10px] text-warm-muted-light dark:text-warm-muted-dark text-center md:text-right max-w-xs leading-normal">
+              {app.tags.skills.length > 0 && <p className="text-[10px] text-warm-muted-light dark:text-warm-muted-dark text-center md:text-right max-w-xs leading-normal">
                 Designed to challenge cognitive skills; does not claim to cure or prevent cognitive decline.
-              </p>
+              </p>}
             </div>
           </div>
         </section>
@@ -236,7 +236,7 @@ export const AppDetailView: React.FC<AppDetailViewProps> = ({
                     })}
                   </span>
                 </div>
-                <div className="pt-2">
+                {app.tags.skills.length > 0 && <div className="pt-2">
                   <span className="text-warm-muted-light dark:text-warm-muted-dark block mb-2">Cognitive Skills Exercised</span>
                   <div className="flex flex-wrap gap-1.5">
                     {app.tags.skills.map((skill) => (
@@ -248,7 +248,7 @@ export const AppDetailView: React.FC<AppDetailViewProps> = ({
                       </span>
                     ))}
                   </div>
-                </div>
+                </div>}
               </div>
             </div>
 

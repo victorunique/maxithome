@@ -1,5 +1,26 @@
 [
   {
+    "id": "clip-bridge",
+    "name": "ClipBridge",
+    "subdomain": "https://clip.maxithome.com/",
+    "repositoryUrl": "https://github.com/victorunique/clip_bridge",
+    "icon": "/icons/clip-bridge.svg",
+    "shortDescription": "Move text, links, images, and files between your devices through a private, password-protected browser workspace.",
+    "longDescription": "ClipBridge is an open-source, self-hosted tool for moving content between your own devices through a private browser workspace. Send text, code, links, images, or files from one device, then retrieve them on another, even on a different network. No client installation is needed, and the sending device can go offline once submission is complete.\n\nUpload multiple files, with a limit of 500 MiB per file, and preview supported images before downloading. Content stays for 24 hours by default, with 1-hour and 7-day options. Copying or downloading does not delete an item; you can delete it manually or let it expire. The interface supports Simplified Chinese and English on phones, tablets, and desktops.\n\nThe linked instance is a private, single-owner workspace that requires its master password. There is no public registration or anonymous sharing; visitors can use the source repository to deploy their own instance. Transfers use HTTPS and private storage, not end-to-end encryption.",
+    "howToUse": "1. Open your instance and unlock the workspace with its master password. Use Remember this device only on a trusted personal device. Visitors without access can follow the GitHub repository's instructions to deploy their own instance.\n2. Enter text, code, or a link, or select files to upload. Each file can be up to 500 MiB.\n3. Choose a retention period of 1 hour, 24 hours, or 7 days, then send the content. Wait for successful submission before closing the sending device.\n4. Open the same instance on another device, unlock it, and find the item in the inbox to copy the text or download the file. An optional six-digit retrieval code locates an item but does not replace authentication.\n5. Delete items when you no longer need them, or leave them until they expire. Copying and downloading alone do not delete them.",
+    "screenshots": ["/screenshots/clip-bridge-1.jpg"],
+    "featured": true,
+    "new": true,
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "tags": {
+      "type": ["Tool"],
+      "skills": [],
+      "difficulty": ["Beginner"],
+      "age": ["12+", "Adult"]
+    }
+  },
+  {
     "id": "flashlearn",
     "name": "FlashLearn",
     "subdomain": "https://victorunique.github.io/flashlearn",

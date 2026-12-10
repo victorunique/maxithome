@@ -47,6 +47,16 @@ const BG_STYLE_MAP: Record<string, string> = {
 };
 
 export const AppIcon: React.FC<AppIconProps> = ({ id, className = 'w-6 h-6' }) => {
+  if (id === 'clip-bridge') {
+    return (
+      <img
+        src="/icons/clip-bridge.svg"
+        alt=""
+        className="w-14 h-14 shrink-0 rounded-xl transition-transform duration-300 group-hover:scale-110"
+      />
+    );
+  }
+
   const IconComponent = ICON_MAP[id] ?? Icons.HelpCircle;
   const bgStyle = BG_STYLE_MAP[id] ?? 'bg-slate-500/10 text-slate-500';
 
