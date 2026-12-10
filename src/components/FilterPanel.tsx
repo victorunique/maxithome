@@ -8,7 +8,7 @@ interface FilterPanelProps {
 }
 
 const FILTER_OPTIONS = {
-  type: ['Tool', 'Game', 'Learning', 'Assessment', 'Other'],
+  type: ['Tool', 'Game', 'Learning', 'Other'],
   skills: [
     'Memory',
     'Focus',
