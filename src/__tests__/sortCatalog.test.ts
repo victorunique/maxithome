@@ -22,10 +22,10 @@ const mockCatalog: CognitiveApp[] = [
     },
   },
   {
-    id: 'flashlearn',
-    name: 'FlashLearn',
-    subdomain: 'https://victorunique.github.io/flashlearn',
-    icon: '/icons/flashlearn.png',
+    id: 'lexicon',
+    name: 'Lexicon',
+    subdomain: 'https://example.com/lexicon',
+    icon: '/icons/lexicon.png',
     shortDescription: 'Flashcard system.',
     longDescription: 'Active recall builder.',
     howToUse: 'Flip cards.',
@@ -62,24 +62,24 @@ const mockCatalog: CognitiveApp[] = [
 describe('sortCatalog', () => {
   it('sorts alphabetically A→Z by name when sort option is "name-asc"', () => {
     const result = sortCatalog(mockCatalog, 'name-asc');
-    expect(result.map((a) => a.name)).toEqual(['Chess', 'FlashLearn', 'Sudoku']);
+    expect(result.map((a) => a.name)).toEqual(['Chess', 'Lexicon', 'Sudoku']);
   });
 
   it('sorts reverse alphabetically Z→A by name when sort option is "name-desc"', () => {
     const result = sortCatalog(mockCatalog, 'name-desc');
-    expect(result.map((a) => a.name)).toEqual(['Sudoku', 'FlashLearn', 'Chess']);
+    expect(result.map((a) => a.name)).toEqual(['Sudoku', 'Lexicon', 'Chess']);
   });
 
   it('sorts by updatedAt descending (newest first) when sort option is "date-newest"', () => {
-    // updatedAt: Sudoku 2026-06-01, FlashLearn 2026-03-10, Chess 2025-09-30
+    // updatedAt: Sudoku 2026-06-01, Lexicon 2026-03-10, Chess 2025-09-30
     const result = sortCatalog(mockCatalog, 'date-newest');
-    expect(result.map((a) => a.id)).toEqual(['sudoku', 'flashlearn', 'chess']);
+    expect(result.map((a) => a.id)).toEqual(['sudoku', 'lexicon', 'chess']);
   });
 
   it('sorts by createdAt ascending (oldest first) when sort option is "date-oldest"', () => {
-    // createdAt: Sudoku 2024-11-01, Chess 2024-12-15, FlashLearn 2025-01-15
+    // createdAt: Sudoku 2024-11-01, Chess 2024-12-15, Lexicon 2025-01-15
     const result = sortCatalog(mockCatalog, 'date-oldest');
-    expect(result.map((a) => a.id)).toEqual(['sudoku', 'chess', 'flashlearn']);
+    expect(result.map((a) => a.id)).toEqual(['sudoku', 'chess', 'lexicon']);
   });
 
   it('returns an empty array when given an empty array', () => {

@@ -70,9 +70,9 @@ MaxitHome aims to be the **"Product Hunt for Cognitive Training"** by aligning w
 1.  **Entry:** User arrives at the MaxitHome homepage.
 2.  **Browsing:** User views a visually appealing grid of cognitive apps.
 3.  **Filtering:** User selects "Memory" from the Cognitive Skills filter list.
-4.  **Reviewing Details:** User clicks "Details" on an app card (e.g., "FlashLearn") to read the instructions, screenshots, and age recommendations without leaving the platform.
+4.  **Reviewing Details:** User clicks "Details" on an app card (e.g., "TalkDrill") to read the instructions, screenshots, and age recommendations without leaving the platform.
 5.  **Bookmarking:** User clicks "Save to Favorites" (adds the app to their LocalStorage-backed list).
-6.  **Launching:** User clicks "Launch App" and is redirected to `https://flashlearn.maxithome.com` (or open in a new tab).
+6.  **Launching:** User clicks "Launch App" and is redirected to `https://talkdrill.maxithome.com/` (or open in a new tab).
 
 ### Journey 2: Accessing Saved Favorites (Returning User)
 1.  **Entry:** User visits MaxitHome.

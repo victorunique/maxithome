@@ -21,29 +21,6 @@
     }
   },
   {
-    "id": "flashlearn",
-    "name": "FlashLearn",
-    "subdomain": "https://victorunique.github.io/flashlearn",
-    "icon": "/icons/flashlearn.png",
-    "shortDescription": "Boost your vocabulary and memory with this interactive flashcard system.",
-    "longDescription": "FlashLearn is an interactive flashcard system designed to systematically boost your vocabulary retention and memory recall. By using active recall and spaced repetition concepts, it helps users internalize new terms, languages, or concepts efficiently.",
-    "howToUse": "1. Select a vocabulary deck or create your own custom flashcards.\n2. Read the prompt on the front of the card, then click to flip and reveal the answer.\n3. Rate your recall difficulty to optimize card review intervals.\n4. Practice daily to build long-term memory retention.",
-    "screenshots": [
-      "/screenshots/flashlearn-1.png",
-      "/screenshots/flashlearn-2.png"
-    ],
-    "featured": true,
-    "new": false,
-    "createdAt": "2025-01-15",
-    "updatedAt": "2026-12-03",
-    "tags": {
-      "type": ["Learning", "Tool"],
-      "skills": ["Memory", "Language"],
-      "difficulty": ["Beginner", "Intermediate", "Advanced"],
-      "age": ["8+", "12+", "Adult", "Senior Friendly"]
-    }
-  },
-  {
     "id": "maths-quest",
     "name": "Maths Quest",
     "subdomain": "https://math-quest.maxithome.com/",
@@ -82,7 +59,7 @@
     "featured": true,
     "new": true,
     "createdAt": "2025-04-10",
-    "updatedAt": "2026-12-03",
+    "updatedAt": "2026-12-13",
     "tags": {
       "type": ["Game", "Learning"],
       "skills": ["Logic", "Reasoning", "Spatial", "Executive Function", "Creativity"],
@@ -312,7 +289,7 @@
     "featured": true,
     "new": true,
     "createdAt": "2026-10-06",
-    "updatedAt": "2026-10-06",
+    "updatedAt": "2026-12-12",
     "tags": {
       "type": ["Tool", "Learning"],
       "skills": ["Language", "Memory", "Focus"],
@@ -336,7 +313,7 @@
     "featured": true,
     "new": true,
     "createdAt": "2026-11-22",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-11",
     "tags": {
       "type": ["Learning", "Tool"],
       "skills": ["Processing Speed", "Focus", "Attention", "Language"],
@@ -360,7 +337,7 @@
     "featured": true,
     "new": true,
     "createdAt": "2026-11-24",
-    "updatedAt": "2026-12-03",
+    "updatedAt": "2026-12-09",
     "tags": {
       "type": ["Tool"],
       "skills": ["Executive Function"],
@@ -384,7 +361,7 @@
     "featured": true,
     "new": true,
     "createdAt": "2026-11-30",
-    "updatedAt": "2026-11-30",
+    "updatedAt": "2026-12-08",
     "tags": {
       "type": ["Tool", "Learning"],
       "skills": ["Focus", "Attention"],

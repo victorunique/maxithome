@@ -1,4 +1,5 @@
 import { describe, it, expect } from 'vitest';
+import { sortCatalog } from '../utils/sortCatalog';
 import fs from 'fs';
 import path from 'path';
 
@@ -27,6 +28,16 @@ describe('apps.json Single Source of Truth', () => {
 describe('apps.json schema and content validation', () => {
   const rootDir = path.resolve(__dirname, '../../');
   const publicAppsJson = path.join(rootDir, 'public/apps.json');
+
+  it('lists the portfolio apps first when sorted by recent updates', () => {
+    const apps = JSON.parse(fs.readFileSync(publicAppsJson, 'utf8'));
+    const ids = sortCatalog(apps, 'date-newest').map(app => app.id);
+    expect(ids).toHaveLength(17);
+    expect(ids).not.toContain('flashlearn');
+    expect(ids.slice(0, 6)).toEqual([
+      'xherbert', 'talkdrill', 'type-orbit', 'clip-bridge', 'party-nest', 'metronome',
+    ]);
+  });
 
   it('should validate the schema of each app in apps.json', () => {
     const apps = JSON.parse(fs.readFileSync(publicAppsJson, 'utf8'));
@@ -96,7 +107,7 @@ describe('apps.json schema and content validation', () => {
     expect(metronome.featured).toBe(true);
     expect(metronome.new).toBe(true);
     expect(metronome.createdAt).toBe('2026-11-30');
-    expect(metronome.updatedAt).toBe('2026-11-30');
+    expect(metronome.updatedAt).toBe('2026-12-08');
     expect(metronome.tags).toEqual({
       type: ['Tool', 'Learning'],
       skills: ['Focus', 'Attention'],

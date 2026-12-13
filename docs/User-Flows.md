@@ -64,11 +64,11 @@ graph TD
 
 ### 2.2 Journey 2: App Details View, Bookmarking, and External Launching
 
-*   **User Objective:** View instructions for "FlashLearn", bookmark it to favorites, and play it.
-*   **Starting Point:** App Card on Homepage or deep-linked path `/apps/flashlearn`.
-*   **Trigger:** User clicks the "Details" button on the "FlashLearn" card.
+*   **User Objective:** View instructions for "TalkDrill", bookmark it to favorites, and play it.
+*   **Starting Point:** App Card on Homepage or deep-linked path `/apps/talkdrill`.
+*   **Trigger:** User clicks the "Details" button on the "TalkDrill" card.
 *   **Navigation Sequence & Logic:**
-    1.  User enters `/apps/flashlearn`. The page dynamically loads details matching the ID `flashlearn` from `apps.json`.
+    1.  User enters `/apps/talkdrill`. The page dynamically loads details matching the ID `talkdrill` from `apps.json`.
     2.  User reviews metadata: Name, Description, instructions ("How to Use"), screenshot gallery, tags, and difficulty.
     3.  User clicks the **Favorite Toggle** button (represented by a heart icon).
     4.  **Branching Logic (Bookmarking):**
@@ -76,7 +76,7 @@ graph TD
         *   *If already favorited:* The app ID is removed from the `favorites` array. The button state returns to an outlined heart.
     5.  User clicks the **"Launch App"** button to launch the tool.
     6.  **Branching Logic (Launching):**
-        *   The link opens in a new browser tab (`target="_blank"`) pointing to the app's subdomain/URL (e.g., `https://victorunique.github.io/flashlearn`), isolating the aggregator from the app's logic.
+        *   The link opens in a new browser tab (`target="_blank"`) pointing to the app's subdomain/URL (e.g., `https://talkdrill.maxithome.com/`), isolating the aggregator from the app's logic.
     7.  **Success Outcome:** The application is successfully bookmarked and launched in a new tab while the MaxitHome portal remains open in the original tab.
     8.  **Cancellation Paths:** User clicks the "Back to Directory" button or uses the browser back button, returning them to the previous filter state.
     9.  **Error Handling & Recovery:**

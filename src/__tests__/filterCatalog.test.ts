@@ -5,10 +5,10 @@ import type { CognitiveApp } from '../types';
 
 const mockCatalog: CognitiveApp[] = [
   {
-    id: 'flashlearn',
-    name: 'FlashLearn',
-    subdomain: 'https://victorunique.github.io/flashlearn',
-    icon: '/icons/flashlearn.png',
+    id: 'lexicon',
+    name: 'Lexicon',
+    subdomain: 'https://example.com/lexicon',
+    icon: '/icons/lexicon.png',
     shortDescription: 'Boost your vocabulary and memory.',
     longDescription: 'Active recall language builder.',
     howToUse: 'Flip cards',
@@ -65,7 +65,7 @@ describe('filterCatalog Algorithm', () => {
   it('filters apps by search query matching descriptions', () => {
     const results = filterCatalog(mockCatalog, defaultFilters, 'vocabulary', []);
     expect(results).toHaveLength(1);
-    expect(results[0].id).toBe('flashlearn');
+    expect(results[0].id).toBe('lexicon');
   });
 
   it('applies OR logic within the same filter category (e.g. Type: Game or Tool)', () => {

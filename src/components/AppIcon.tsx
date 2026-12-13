@@ -7,7 +7,6 @@ interface AppIconProps {
 }
 
 const ICON_MAP: Record<string, React.ComponentType<{ className?: string }>> = {
-  flashlearn: Icons.Languages,
   'maths-quest': Icons.Calculator,
   xherbert: Icons.Bot,
   'word-search': Icons.Search,
@@ -27,7 +26,6 @@ const ICON_MAP: Record<string, React.ComponentType<{ className?: string }>> = {
 };
 
 const BG_STYLE_MAP: Record<string, string> = {
-  flashlearn: 'bg-orange-500/10 text-orange-500 dark:text-orange-400',
   'maths-quest': 'bg-cyan-500/10 text-cyan-500 dark:text-cyan-400',
   xherbert: 'bg-indigo-500/10 text-indigo-500 dark:text-indigo-400',
   'word-search': 'bg-green-500/10 text-green-500 dark:text-green-400',

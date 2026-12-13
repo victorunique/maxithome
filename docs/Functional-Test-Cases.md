@@ -44,7 +44,7 @@ This specification document outlines functional test cases at the UI and feature
 
 ### Feature: Global Search Input
 *   **Test Case ID:** FT-SEARCH-01
-*   **Preconditions:** App catalog `apps.json` contains active records (e.g., "FlashLearn", "Maths Quest", "Herbert"). Search field is empty.
+*   **Preconditions:** App catalog `apps.json` contains active records (e.g., "TalkDrill", "Maths Quest", "Herbert"). Search field is empty.
 *   **Steps:**
     1. Focus on the search input box.
     2. Type the query `"logic"`.
@@ -117,7 +117,7 @@ This specification document outlines functional test cases at the UI and feature
     1. Click the Sort dropdown.
     2. Select "Name (A → Z)".
     3. Observe the card grid.
-*   **Expected Result:** The App Cards reorder alphabetically by name in ascending order (e.g., BlockCraft, Chess, FlashLearn, Gomoku, ...).
+*   **Expected Result:** The App Cards reorder alphabetically by name in ascending order (e.g., BlockCraft, Chess, ClipBridge, Gomoku, ...).
 *   **Priority:** High
 
 *   **Test Case ID:** FT-SORT-03
@@ -193,13 +193,13 @@ This specification document outlines functional test cases at the UI and feature
 *   **Test Case ID:** FT-DETAIL-01
 *   **Preconditions:** User is on the Homepage directory.
 *   **Steps:**
-    1. Click the "Details" button on the "FlashLearn" card.
+    1. Click the "Details" button on the "TalkDrill" card.
     2. Observe the browser URL and page layout.
-*   **Expected Result:** The page navigates to `/apps/flashlearn`. The details view dynamically populates text fields (Name, description, "How to Use" instructions) matching the `"flashlearn"` ID record. Document title changes to `FlashLearn | MindFlex Cognitive Apps`.
+*   **Expected Result:** The page navigates to `/apps/talkdrill`. The details view dynamically populates text fields (Name, description, "How to Use" instructions) matching the `"talkdrill"` ID record. Document title changes to `TalkDrill | MindFlex Cognitive Apps`.
 *   **Priority:** High
 
 *   **Test Case ID:** FT-DETAIL-02
-*   **Preconditions:** User is on `/apps/flashlearn`.
+*   **Preconditions:** User is on `/apps/talkdrill`.
 *   **Steps:**
     1. Click the Left/Right navigation arrows on the Screenshot Gallery Carousel.
     2. Tab through indicators via keyboard.
@@ -207,7 +207,7 @@ This specification document outlines functional test cases at the UI and feature
 *   **Priority:** Medium
 
 *   **Test Case ID:** FT-DETAIL-03
-*   **Preconditions:** User is on `/apps/flashlearn`.
+*   **Preconditions:** User is on `/apps/talkdrill`.
 *   **Steps:**
     1. Locate the "Related Apps" card grid.
     2. Observe the recommendations.
@@ -215,7 +215,7 @@ This specification document outlines functional test cases at the UI and feature
 *   **Priority:** Medium
 
 *   **Test Case ID:** FT-DETAIL-04
-*   **Preconditions:** User is on `/apps/flashlearn`.
+*   **Preconditions:** User is on `/apps/talkdrill`.
 *   **Steps:**
     1. Click the "← Back to Directory" link.
 *   **Expected Result:** User is navigated back to the `/` root. The homepage restores the exact search queries, filter state, and scroll position previously set before the user entered the details route.

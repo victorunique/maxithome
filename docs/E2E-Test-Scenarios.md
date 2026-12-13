@@ -35,19 +35,19 @@ This specification document outlines End-to-End (E2E) testing scenarios for Maxi
 
 ### E2E-FLOW-02: App Detail Lifecycle & Outbound Launch
 1.  **Start State:** User is on the Homepage directory.
-2.  **Action - Detail Entry:** User identifies the card for "FlashLearn" and clicks "Details".
-    *   *Verification:* Router redirects path to `/apps/flashlearn`. Page displays:
-        *   App Title: "FlashLearn".
-        *   Instruction Text: "Boost your vocabulary and memory..."
+2.  **Action - Detail Entry:** User identifies the card for "TalkDrill" and clicks "Details".
+    *   *Verification:* Router redirects path to `/apps/talkdrill`. Page displays:
+        *   App Title: "TalkDrill".
+        *   Instruction Text: "1. Import foreign sentences or draft your source text to generate idiomatic spoken translations."
         *   Screenshot Gallery Carousel is populated.
         *   FTC Legal outcome disclaimer is displayed.
-        *   Document title changes to `FlashLearn | MindFlex Cognitive Apps`.
+        *   Document title changes to `TalkDrill | MindFlex Cognitive Apps`.
 3.  **Action - Bookmarking:** User clicks the Heart Bookmark toggle.
-    *   *Verification:* Heart icon changes from outlined to solid colored. Browser `LocalStorage` key `maxithome_favorites` contains `"flashlearn"`.
+    *   *Verification:* Heart icon changes from outlined to solid colored. Browser `LocalStorage` key `maxithome_favorites` contains `"talkdrill"`.
 4.  **Action - Tab Navigation Carousel:** User clicks the "Next" button in the gallery carousel.
     *   *Verification:* Slideshow shifts horizontally to reveal the second screenshot. Alt tags load dynamically.
 5.  **Action - Launching Redirect:** User clicks the primary CTA button "Launch App".
-    *   *Verification:* Browser opens a new tab (`target="_blank"`, `rel="noopener noreferrer"`) loading `https://victorunique.github.io/flashlearn`. The main MaxitHome aggregator page remains active in the original tab. Custom analytics hook `trackAppLaunch` logs the event details.
+    *   *Verification:* Browser opens a new tab (`target="_blank"`, `rel="noopener noreferrer"`) loading `https://talkdrill.maxithome.com/`. The main MaxitHome aggregator page remains active in the original tab. Custom analytics hook `trackAppLaunch` logs the event details.
 6.  **Action - State Retention on Return:** User returns to the MaxitHome tab and clicks "← Back to Directory".
     *   *Verification:* Router returns user to the `/` root, preserving previously applied search/filter inputs and grid scroll location.
 

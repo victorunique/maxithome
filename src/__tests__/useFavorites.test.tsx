@@ -28,7 +28,7 @@ describe('useFavorites Hook', () => {
     
     expect(result.current.favorites).toEqual(['sudoku', 'herbert']);
     expect(result.current.isFavorite('sudoku')).toBe(true);
-    expect(result.current.isFavorite('flashlearn')).toBe(false);
+    expect(result.current.isFavorite('lexicon')).toBe(false);
   });
 
   it('toggles favorites state and persists to local storage', () => {
