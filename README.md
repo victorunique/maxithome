@@ -108,8 +108,15 @@ The 山河万象 · Land of Endless Stories entry links to https://loes.maxithom
 and includes its GitHub repository, bilingual name, gameplay instructions, and
 three live 1600×900 screenshots captured on 2026-12-03. The catalogue now includes
 a `4+` age filter for Maths Quest's younger pupils. See the
-[app catalogue audit](docs/App-Catalog-Audit.md) for all 17 entries' classifications,
+[app catalogue audit](docs/App-Catalog-Audit.md) for the December 3 snapshot of classifications,
 source evidence, recommendation criteria, and verification limits.
+
+[FamilyRoots](https://roots.maxithome.com/) requires a family passcode. Its
+[source repository](https://github.com/victorunique/family-roots) includes
+self-hosting instructions and the original `public/mark.svg` icon. The three
+1600×900 screenshots were captured locally on 2026-12-16 using the web client
+at `0e23df5` with fictional data for the family tree, bilingual relationship
+lookup and family stories. No production family records were used.
 
 ---
 

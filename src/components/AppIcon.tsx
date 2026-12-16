@@ -45,10 +45,10 @@ const BG_STYLE_MAP: Record<string, string> = {
 };
 
 export const AppIcon: React.FC<AppIconProps> = ({ id, className = 'w-6 h-6' }) => {
-  if (id === 'clip-bridge') {
+  if (id === 'clip-bridge' || id === 'family-roots') {
     return (
       <img
-        src="/icons/clip-bridge.svg"
+        src={`/icons/${id}.svg`}
         alt=""
         className="w-14 h-14 shrink-0 rounded-xl transition-transform duration-300 group-hover:scale-110"
       />

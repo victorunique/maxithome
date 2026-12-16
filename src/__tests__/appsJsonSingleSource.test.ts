@@ -32,11 +32,31 @@ describe('apps.json schema and content validation', () => {
   it('lists the portfolio apps first when sorted by recent updates', () => {
     const apps = JSON.parse(fs.readFileSync(publicAppsJson, 'utf8'));
     const ids = sortCatalog(apps, 'date-newest').map(app => app.id);
-    expect(ids).toHaveLength(17);
+    expect(ids).toHaveLength(18);
     expect(ids).not.toContain('flashlearn');
-    expect(ids.slice(0, 6)).toEqual([
-      'xherbert', 'talkdrill', 'type-orbit', 'clip-bridge', 'party-nest', 'metronome',
+    expect(ids.slice(0, 7)).toEqual([
+      'family-roots', 'xherbert', 'talkdrill', 'type-orbit', 'clip-bridge', 'party-nest', 'metronome',
     ]);
+  });
+
+  it('links FamilyRoots to the private tree and source repository with local previews', () => {
+    const apps = JSON.parse(fs.readFileSync(publicAppsJson, 'utf8'));
+    const entries = apps.filter((app: { id: string }) => app.id === 'family-roots');
+    expect(entries).toHaveLength(1);
+    const [roots] = entries;
+    expect(roots.name).toBe('FamilyRoots');
+    expect(roots.subdomain).toBe('https://roots.maxithome.com/');
+    expect(roots.repositoryUrl).toBe('https://github.com/victorunique/family-roots');
+    expect(roots.shortDescription).toMatch(/passcode/i);
+    expect(roots.icon).toBe('/icons/family-roots.svg');
+    expect(roots.screenshots).toEqual([
+      '/screenshots/family-roots-1.png',
+      '/screenshots/family-roots-2.png',
+      '/screenshots/family-roots-3.png',
+    ]);
+    for (const asset of [roots.icon, ...roots.screenshots]) {
+      expect(fs.statSync(path.join(rootDir, 'public', asset)).size).toBeGreaterThan(0);
+    }
   });
 
   it('should validate the schema of each app in apps.json', () => {

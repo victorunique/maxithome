@@ -1,5 +1,30 @@
 [
   {
+    "id": "family-roots",
+    "name": "FamilyRoots",
+    "subdomain": "https://roots.maxithome.com/",
+    "repositoryUrl": "https://github.com/victorunique/family-roots",
+    "icon": "/icons/family-roots.svg",
+    "shortDescription": "A bilingual family tree. Passcode required.",
+    "longDescription": "In the fictional family shown here, Mia calls Leo 弟弟 (dì di), her younger brother. Leo calls Mia 姐姐 (jiě jie), his older sister. Pick any two relatives in FamilyRoots to trace the path between them and compare kinship terms in Chinese and English, with pinyin and audio.\n\nExplore your family roots in an interactive family tree (家谱). Switch between English and Simplified Chinese, search by name or nickname, and open Memories to read stories or browse family photos and events.\n\nThe linked tree is private and requires a family passcode. To start your own tree, follow the self-hosting guide in the open-source GitHub repository.",
+    "howToUse": "1. Sign in with the User passcode from your family administrator for read-only access.\n2. Open Family tree and search for a relative. Select them to see the tree from their perspective, or switch to List to browse profiles.\n3. In Relationships, choose the person speaking and the person being addressed. Compare both answers and follow the relationship paths.\n4. Open Memories and filter by person to find their stories, events and photos.\n5. To grow the tree, sign in with the Admin passcode. Open a profile, choose Add a relative and create a profile or link an existing person.",
+    "screenshots": [
+      "/screenshots/family-roots-1.png",
+      "/screenshots/family-roots-2.png",
+      "/screenshots/family-roots-3.png"
+    ],
+    "featured": true,
+    "new": true,
+    "createdAt": "2026-12-16",
+    "updatedAt": "2026-12-16",
+    "tags": {
+      "type": ["Tool", "Learning"],
+      "skills": ["Language"],
+      "difficulty": ["Beginner"],
+      "age": ["8+", "12+", "Adult", "Senior Friendly"]
+    }
+  },
+  {
     "id": "clip-bridge",
     "name": "ClipBridge",
     "subdomain": "https://clip.maxithome.com/",
