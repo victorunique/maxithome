@@ -393,30 +393,5 @@
       "difficulty": ["Beginner", "Intermediate", "Advanced"],
       "age": ["8+", "12+", "Adult", "Senior Friendly"]
     }
-  },
-  {
-    "id": "land-of-endless-stories",
-    "name": "山河万象 · Land of Endless Stories",
-    "subdomain": "https://loes.maxithome.com/",
-    "repositoryUrl": "https://github.com/victorunique/land-of-endless-stories",
-    "icon": "/icons/land-of-endless-stories.svg",
-    "shortDescription": "Build settlements and explore a living, Tang-inspired world where people, places, and history persist across colony and adventure modes.",
-    "longDescription": "山河万象 (Land of Endless Stories) is a browser-based world simulation set in a fictional land inspired by Tang-era culture. Generate a seeded landscape, survey its terrain and resources, and establish a settlement. Plan farms, workshops, homes, and waterways while managing supplies, residents, trade, and defence. Survival, injury, and death are part of the simulation.\n\nSwitch from pausable colony management to action-driven adventure in the same persistent world. Travel between settlements, hear rumours, trade, take commissions, and recruit companions; retire your traveller as a resident or return to governing your colony. Browse the Legends chronicle to follow people, settlements, factions, and the history your choices create.\n\nThe interface supports Simplified Chinese and English. Simulation runs locally in your browser, with offline play available after the app and content have finished downloading. Saves stay in the current browser; export backups to keep or move your worlds.",
-    "howToUse": "1. Enter a world seed, choose a world size and climate, then generate the world. Survey map layers and use Find Legal Embark Site to find a starting site.\n2. Choose your starting party and supplies, then confirm the site. Start with the colony tutorial: designate farm and storage zones, place building blueprints, and issue water, farming, and construction jobs.\n3. Unpause to let residents work. Manage resources and labour, inspect map tiles, and pause again to plan your next steps.\n4. Open the dual-mode panel to hand over the colony to autonomous management and enter the same world as a traveller. Use the adventure panel to move, rest, trade, and explore; actions advance time.\n5. Read the Legends chronicle, retire your traveller or take over the colony again, and save regularly. Export a .shanhe-save backup before changing devices or clearing browser data.",
-    "screenshots": [
-      "/screenshots/land-of-endless-stories-1.png",
-      "/screenshots/land-of-endless-stories-2.png",
-      "/screenshots/land-of-endless-stories-3.png"
-    ],
-    "featured": true,
-    "new": true,
-    "createdAt": "2026-12-03",
-    "updatedAt": "2026-12-03",
-    "tags": {
-      "type": ["Game"],
-      "skills": ["Spatial", "Reasoning", "Creativity", "Executive Function", "Decision Making"],
-      "difficulty": ["Intermediate", "Advanced"],
-      "age": ["12+", "Adult"]
-    }
   }
 ]

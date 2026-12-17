@@ -32,8 +32,9 @@ describe('apps.json schema and content validation', () => {
   it('lists the portfolio apps first when sorted by recent updates', () => {
     const apps = JSON.parse(fs.readFileSync(publicAppsJson, 'utf8'));
     const ids = sortCatalog(apps, 'date-newest').map(app => app.id);
-    expect(ids).toHaveLength(18);
+    expect(ids).toHaveLength(17);
     expect(ids).not.toContain('flashlearn');
+    expect(ids).not.toContain('land-of-endless-stories');
     expect(ids.slice(0, 7)).toEqual([
       'family-roots', 'xherbert', 'talkdrill', 'type-orbit', 'clip-bridge', 'party-nest', 'metronome',
     ]);
