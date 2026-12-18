@@ -38,10 +38,38 @@ describe('apps.json schema and content validation', () => {
     expect(ids).not.toContain('land-of-endless-stories');
     expect(ids).not.toContain('word-search');
     expect(ids).not.toContain('sudoku');
-    expect(ids.slice(0, 9)).toEqual([
-      'comet-sudoku', 'word-glimpse', 'family-roots', 'xherbert', 'talkdrill',
+    expect(ids).not.toContain('gomoku');
+    expect(ids.slice(0, 10)).toEqual([
+      'gomoku-arena', 'comet-sudoku', 'word-glimpse', 'family-roots', 'xherbert', 'talkdrill',
       'type-orbit', 'clip-bridge', 'party-nest', 'metronome',
     ]);
+  });
+
+  it('replaces Gomoku with one Gomoku Arena entry and local previews', () => {
+    const apps = JSON.parse(fs.readFileSync(publicAppsJson, 'utf8'));
+    const games = apps.filter((app: { name: string }) => /gomoku/i.test(app.name));
+    expect(games).toHaveLength(1);
+    const [game] = games;
+    expect(game).toMatchObject({
+      id: 'gomoku-arena',
+      name: 'Gomoku Arena',
+      subdomain: 'https://gomoku.maxithome.com/',
+      repositoryUrl: 'https://github.com/victorunique/gomoku-arena',
+      featured: true,
+      new: true,
+      icon: '/icons/gomoku-arena.svg',
+      screenshots: [
+        '/screenshots/gomoku-arena-1.png',
+        '/screenshots/gomoku-arena-2.png',
+        '/screenshots/gomoku-arena-3.png',
+      ],
+      tags: { type: ['Game'] },
+    });
+    expect(game.howToUse.split('\n')).toHaveLength(5);
+    expect(game.longDescription).not.toContain('\\n');
+    for (const asset of [game.icon, ...game.screenshots]) {
+      expect(fs.statSync(path.join(rootDir, 'public', asset)).size).toBeGreaterThan(0);
+    }
   });
 
   it('replaces Sudoku with one Comet Sudoku entry and local previews', () => {

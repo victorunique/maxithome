@@ -127,6 +127,12 @@ The three 1600×900 screenshots were captured from the live game on 2026-12-18.
 They show Easy 1 in progress, an explained hint in Medium 1 in dark mode,
 and the Easy star map after completing seven puzzles.
 
+[Gomoku Arena](https://gomoku.maxithome.com/) uses the inline SVG favicon from
+its [source repository](https://github.com/victorunique/gomoku-arena/blob/main/index.html).
+The three 1600×900 screenshots were captured from the live game on 2026-12-18.
+They show a hint in a two-player game, the computer opponent settings and
+a diagonal win in dark mode.
+
 ---
 
 ## 7. Deployment Instructions

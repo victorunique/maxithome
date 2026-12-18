@@ -117,7 +117,7 @@ This specification document outlines functional test cases at the UI and feature
     1. Click the Sort dropdown.
     2. Select "Name (A → Z)".
     3. Observe the card grid.
-*   **Expected Result:** The App Cards reorder alphabetically by name in ascending order (e.g., BlockCraft, Chess, ClipBridge, Gomoku, ...).
+*   **Expected Result:** The App Cards reorder alphabetically by name in ascending order (e.g., BlockCraft, Chess, ClipBridge, Comet Sudoku, FamilyRoots, Gomoku Arena, ...).
 *   **Priority:** High
 
 *   **Test Case ID:** FT-SORT-03

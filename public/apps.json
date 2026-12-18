@@ -1,5 +1,30 @@
 [
   {
+    "id": "gomoku-arena",
+    "name": "Gomoku Arena",
+    "subdomain": "https://gomoku.maxithome.com/",
+    "repositoryUrl": "https://github.com/victorunique/gomoku-arena",
+    "icon": "/icons/gomoku-arena.svg",
+    "shortDescription": "Play five in a row against the computer or a friend.",
+    "longDescription": "In Gomoku Arena, the goal is to connect exactly five stones of your colour on a 15×15 board. You can win horizontally, vertically or diagonally. A line of six or more keeps the game going.\n\nPlay against the computer on Easy, Medium or Hard, or take turns with a friend on the same device. In Classic, Black plays first. In Pro (Swap2), one player places the first three stones before either player knows which colour they will play.\n\nUse Hint to see a suggested move and why it helps. You can resume an unfinished game in the same browser without an account.",
+    "howToUse": "1. Choose Play vs Computer and a difficulty, or select Two Players to share the board.\n2. For a quick start, keep Classic and select Start Game. Against the computer, you can choose who plays Black first.\n3. If you choose Pro (Swap2), the first player places black, white and black. The other player picks a colour or adds two stones and lets the first player choose. White plays next.\n4. Click an empty intersection to place a stone. On a touchscreen, tap once to preview and again to confirm.\n5. Watch for your opponent’s open lines while building your own. Connect exactly five stones to win, then select Play Again for a rematch.",
+    "screenshots": [
+      "/screenshots/gomoku-arena-1.png",
+      "/screenshots/gomoku-arena-2.png",
+      "/screenshots/gomoku-arena-3.png"
+    ],
+    "featured": true,
+    "new": true,
+    "createdAt": "2026-12-18",
+    "updatedAt": "2026-12-18",
+    "tags": {
+      "type": ["Game"],
+      "skills": ["Logic", "Reasoning", "Spatial", "Decision Making"],
+      "difficulty": ["Beginner", "Intermediate", "Advanced"],
+      "age": ["8+", "12+", "Adult", "Senior Friendly"]
+    }
+  },
+  {
     "id": "comet-sudoku",
     "name": "Comet Sudoku",
     "subdomain": "https://sudoku.maxithome.com/",
@@ -161,29 +186,6 @@
     "tags": {
       "type": ["Game"],
       "skills": ["Logic", "Reasoning", "Spatial", "Executive Function", "Decision Making"],
-      "difficulty": ["Beginner", "Intermediate", "Advanced"],
-      "age": ["8+", "12+", "Adult", "Senior Friendly"]
-    }
-  },
-  {
-    "id": "gomoku",
-    "name": "Gomoku",
-    "subdomain": "https://victorunique.github.io/gomoku",
-    "icon": "/icons/gomoku.png",
-    "shortDescription": "Five-in-a-row. Simple rules, deep strategic possibilities.",
-    "longDescription": "Gomoku, also known as Five-in-a-Row, is a traditional abstract strategy board game. It challenges spatial visual skills and focus. Be the first player to place an unbroken line of five stones of your color horizontally, vertically, or diagonally.",
-    "howToUse": "1. Take turns placing a colored stone on any empty intersection on the grid.\n2. Attempt to create a consecutive sequence of five stones in a row.\n3. Actively block your opponent's growing lines of three or four stones.\n4. Form an open-ended line of stones to secure victory.",
-    "screenshots": [
-      "/screenshots/gomoku-1.png",
-      "/screenshots/gomoku-2.png"
-    ],
-    "featured": false,
-    "new": false,
-    "createdAt": "2025-05-05",
-    "updatedAt": "2026-12-03",
-    "tags": {
-      "type": ["Game"],
-      "skills": ["Logic", "Reasoning", "Spatial", "Decision Making"],
       "difficulty": ["Beginner", "Intermediate", "Advanced"],
       "age": ["8+", "12+", "Adult", "Senior Friendly"]
     }

@@ -6,13 +6,12 @@ interface AppIconProps {
   className?: string;
 }
 
-const SVG_ICONS = new Set(['clip-bridge', 'comet-sudoku', 'family-roots', 'word-glimpse']);
+const SVG_ICONS = new Set(['clip-bridge', 'comet-sudoku', 'family-roots', 'gomoku-arena', 'word-glimpse']);
 
 const ICON_MAP: Record<string, React.ComponentType<{ className?: string }>> = {
   'maths-quest': Icons.Calculator,
   xherbert: Icons.Bot,
   chess: Icons.Crown,
-  gomoku: Icons.CircleDot,
   uno: Icons.Layers,
   'match-3': Icons.Gem,
   'block-craft': Icons.Box,
@@ -27,7 +26,6 @@ const BG_STYLE_MAP: Record<string, string> = {
   'maths-quest': 'bg-cyan-500/10 text-cyan-500 dark:text-cyan-400',
   xherbert: 'bg-indigo-500/10 text-indigo-500 dark:text-indigo-400',
   chess: 'bg-yellow-500/10 text-yellow-600 dark:text-yellow-400',
-  gomoku: 'bg-slate-700/10 text-slate-600 dark:text-slate-300',
   uno: 'bg-red-500/10 text-red-500 dark:text-red-400',
   'match-3': 'bg-pink-500/10 text-pink-500 dark:text-pink-400',
   'block-craft': 'bg-emerald-500/10 text-emerald-500 dark:text-emerald-400',

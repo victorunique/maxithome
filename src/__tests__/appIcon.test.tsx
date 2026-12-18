@@ -3,9 +3,9 @@ import { render } from '@testing-library/react';
 import { AppIcon } from '../components/AppIcon';
 
 describe('AppIcon component', () => {
-  it('renders the original Comet Sudoku icon', () => {
-    const { container } = render(<AppIcon id="comet-sudoku" />);
-    expect(container.querySelector('img')?.getAttribute('src')).toBe('/icons/comet-sudoku.svg');
+  it.each(['comet-sudoku', 'gomoku-arena'])('renders the original %s icon', (id) => {
+    const { container } = render(<AppIcon id={id} />);
+    expect(container.querySelector('img')?.getAttribute('src')).toBe(`/icons/${id}.svg`);
   });
 
   it('should render icon container with correct style for talkdrill', () => {

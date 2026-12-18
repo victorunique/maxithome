@@ -60,11 +60,11 @@ This specification document outlines End-to-End (E2E) testing scenarios for Maxi
 *   **Test Environment:** Standard browser viewport.
 
 ### E2E-FLOW-03: Favorites Dashboard & Offline Mode
-1.  **Start State:** User has previously bookmarked `"comet-sudoku"` and `"gomoku"`. Browser `LocalStorage` contains `["comet-sudoku", "gomoku"]`. User loads `/`.
+1.  **Start State:** User has previously bookmarked `"comet-sudoku"` and `"gomoku-arena"`. Browser `LocalStorage` contains `["comet-sudoku", "gomoku-arena"]`. User loads `/`.
 2.  **Action - Bookmarks Toggle:** User clicks the "Favorites Only" switch in the header.
-    *   *Verification:* The directory grid filters immediately to only display the two cards for "Comet Sudoku" and "Gomoku".
-3.  **Action - Remove Bookmark:** User clicks the Heart toggle on the "Gomoku" card.
-    *   *Verification:* The "Gomoku" card disappears from the grid immediately. `LocalStorage` favorites array is updated to `["comet-sudoku"]`.
+    *   *Verification:* The directory grid filters immediately to only display the two cards for "Comet Sudoku" and "Gomoku Arena".
+3.  **Action - Remove Bookmark:** User clicks the Heart toggle on the "Gomoku Arena" card.
+    *   *Verification:* The "Gomoku Arena" card disappears from the grid immediately. `LocalStorage` favorites array is updated to `["comet-sudoku"]`.
 4.  **Action - Clear All Bookmarks:** User removes the bookmark for "Comet Sudoku".
     *   *Verification:* The grid transitions to an empty favorites view showing: *"You haven't saved any apps yet! Browse the directory and click the heart icon to save."*
 5.  **Action - Offline Operations:** User disconnects network coverage (offline simulation) and reloads the homepage.
