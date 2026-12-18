@@ -35,9 +35,39 @@ describe('apps.json schema and content validation', () => {
     expect(ids).toHaveLength(17);
     expect(ids).not.toContain('flashlearn');
     expect(ids).not.toContain('land-of-endless-stories');
-    expect(ids.slice(0, 7)).toEqual([
-      'family-roots', 'xherbert', 'talkdrill', 'type-orbit', 'clip-bridge', 'party-nest', 'metronome',
+    expect(ids).not.toContain('word-search');
+    expect(ids.slice(0, 8)).toEqual([
+      'word-glimpse', 'family-roots', 'xherbert', 'talkdrill', 'type-orbit', 'clip-bridge', 'party-nest', 'metronome',
     ]);
+  });
+
+  it('lists WordGlimpse once with links, game and learning filters, and local previews', () => {
+    const apps = JSON.parse(fs.readFileSync(publicAppsJson, 'utf8'));
+    const entries = apps.filter((app: { id: string }) => app.id === 'word-glimpse');
+    expect(entries).toHaveLength(1);
+    const [game] = entries;
+    expect(game).toMatchObject({
+      name: 'WordGlimpse',
+      subdomain: 'https://word.maxithome.com/',
+      repositoryUrl: 'https://github.com/victorunique/word-glimpse',
+      featured: true,
+      new: true,
+      icon: '/icons/word-glimpse.svg',
+      screenshots: [
+        '/screenshots/word-glimpse-1.png',
+        '/screenshots/word-glimpse-2.png',
+        '/screenshots/word-glimpse-3.png',
+      ],
+      tags: {
+        type: ['Game', 'Learning'],
+        skills: ['Language', 'Focus', 'Attention'],
+        difficulty: ['Beginner', 'Intermediate', 'Advanced'],
+        age: ['8+', '12+', 'Adult', 'Senior Friendly'],
+      },
+    });
+    for (const asset of [game.icon, ...game.screenshots]) {
+      expect(fs.statSync(path.join(rootDir, 'public', asset)).size).toBeGreaterThan(0);
+    }
   });
 
   it('links FamilyRoots to the private tree and source repository with local previews', () => {

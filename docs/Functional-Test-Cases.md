@@ -125,7 +125,7 @@ This specification document outlines functional test cases at the UI and feature
 *   **Steps:**
     1. Change the Sort dropdown to "Name (Z → A)".
     2. Observe the card grid.
-*   **Expected Result:** The App Cards reorder alphabetically by name in descending order (e.g., Word Search, Uno, Sudoku, ...).
+*   **Expected Result:** The App Cards reorder alphabetically by name in descending order (e.g., XHerbert, WordGlimpse, Uno, ...).
 *   **Priority:** High
 
 *   **Test Case ID:** FT-SORT-04

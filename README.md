@@ -115,6 +115,12 @@ self-hosting instructions and the original `public/mark.svg` icon. The three
 at `0e23df5` with fictional data for the family tree, bilingual relationship
 lookup and family stories. No production family records were used.
 
+[WordGlimpse](https://word.maxithome.com/) uses the original SVG icon from its
+[source repository](https://github.com/victorunique/word-glimpse). The three
+1600×900 screenshots were captured from the live game on 2026-12-18. They show
+the United Kingdom Daily Challenge in progress, Browse Themes in dark mode
+and the saved Wales word card in My Vocabulary.
+
 ---
 
 ## 7. Deployment Instructions

@@ -1,5 +1,30 @@
 [
   {
+    "id": "word-glimpse",
+    "name": "WordGlimpse",
+    "subdomain": "https://word.maxithome.com/",
+    "repositoryUrl": "https://github.com/victorunique/word-glimpse",
+    "icon": "/icons/word-glimpse.svg",
+    "shortDescription": "Find hidden words and save them for review.",
+    "longDescription": "WordGlimpse is a British English word search game. Try the Daily Challenge, mix and match 50 built-in themes or turn your own word list into a puzzle. Five difficulty levels range from a 6×6 grid with words running right or down to a 15×15 grid with words in all eight directions.\n\nPlay Classic for a personal best, take your time in Zen with unlimited hints or race the clock in Time Trial. Select a word you've found to see its meaning and an example sentence, then save it to My Vocabulary for later review.\n\nNo account is needed. Progress and saved words stay on your device. Once offline setup is complete, you can play built-in puzzles without an internet connection.",
+    "howToUse": "1. Pick a difficulty for the Daily Challenge, or open Browse Themes to choose a mode, difficulty and one or more themes.\n2. Look for a word from the list. Drag from its first letter to its last, or tap the two ends in spelling order.\n3. Select a crossed-out word to open its word card. Choose Save Word to add it to My Vocabulary, then close the card and select Resume.\n4. Find all the words to finish the puzzle and review them under Review Words.\n5. To practise your own vocabulary, open My Word Lists and paste words or import a TXT, CSV or JSON file.",
+    "screenshots": [
+      "/screenshots/word-glimpse-1.png",
+      "/screenshots/word-glimpse-2.png",
+      "/screenshots/word-glimpse-3.png"
+    ],
+    "featured": true,
+    "new": true,
+    "createdAt": "2026-12-18",
+    "updatedAt": "2026-12-18",
+    "tags": {
+      "type": ["Game", "Learning"],
+      "skills": ["Language", "Focus", "Attention"],
+      "difficulty": ["Beginner", "Intermediate", "Advanced"],
+      "age": ["8+", "12+", "Adult", "Senior Friendly"]
+    }
+  },
+  {
     "id": "family-roots",
     "name": "FamilyRoots",
     "subdomain": "https://roots.maxithome.com/",
@@ -90,29 +115,6 @@
       "skills": ["Logic", "Reasoning", "Spatial", "Executive Function", "Creativity"],
       "difficulty": ["Beginner", "Intermediate", "Advanced"],
       "age": ["12+", "Adult"]
-    }
-  },
-  {
-    "id": "word-search",
-    "name": "Word Search",
-    "subdomain": "https://victorunique.github.io/word_search",
-    "icon": "/icons/word-search.png",
-    "shortDescription": "Enhance pattern recognition by finding hidden words in the grid.",
-    "longDescription": "Word Search is a classic word-finding puzzle designed to enhance visual search capabilities, focus, and spelling. Scan letter grids horizontally, vertically, or diagonally to locate hidden words matching the theme.",
-    "howToUse": "1. Select a theme or grid size to initialize the word search.\n2. Scan the letter grid to find words listed in the vocabulary panel.\n3. Click and drag across the letters to highlight and select a word.\n4. Find all words to complete the puzzle and track your time.",
-    "screenshots": [
-      "/screenshots/word-search-1.png",
-      "/screenshots/word-search-2.png"
-    ],
-    "featured": false,
-    "new": false,
-    "createdAt": "2025-02-20",
-    "updatedAt": "2026-12-03",
-    "tags": {
-      "type": ["Game"],
-      "skills": ["Focus", "Attention", "Language"],
-      "difficulty": ["Beginner", "Intermediate", "Advanced"],
-      "age": ["8+", "12+", "Adult", "Senior Friendly"]
     }
   },
   {

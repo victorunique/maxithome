@@ -9,7 +9,6 @@ interface AppIconProps {
 const ICON_MAP: Record<string, React.ComponentType<{ className?: string }>> = {
   'maths-quest': Icons.Calculator,
   xherbert: Icons.Bot,
-  'word-search': Icons.Search,
   sudoku: Icons.Grid3X3,
   chess: Icons.Crown,
   gomoku: Icons.CircleDot,
@@ -27,7 +26,6 @@ const ICON_MAP: Record<string, React.ComponentType<{ className?: string }>> = {
 const BG_STYLE_MAP: Record<string, string> = {
   'maths-quest': 'bg-cyan-500/10 text-cyan-500 dark:text-cyan-400',
   xherbert: 'bg-indigo-500/10 text-indigo-500 dark:text-indigo-400',
-  'word-search': 'bg-green-500/10 text-green-500 dark:text-green-400',
   sudoku: 'bg-blue-500/10 text-blue-500 dark:text-blue-400',
   chess: 'bg-yellow-500/10 text-yellow-600 dark:text-yellow-400',
   gomoku: 'bg-slate-700/10 text-slate-600 dark:text-slate-300',
@@ -43,7 +41,7 @@ const BG_STYLE_MAP: Record<string, string> = {
 };
 
 export const AppIcon: React.FC<AppIconProps> = ({ id, className = 'w-6 h-6' }) => {
-  if (id === 'clip-bridge' || id === 'family-roots') {
+  if (id === 'clip-bridge' || id === 'family-roots' || id === 'word-glimpse') {
     return (
       <img
         src={`/icons/${id}.svg`}
