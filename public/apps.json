@@ -1,5 +1,30 @@
 [
   {
+    "id": "comet-sudoku",
+    "name": "Comet Sudoku",
+    "subdomain": "https://sudoku.maxithome.com/",
+    "repositoryUrl": "https://github.com/victorunique/comet-sudoku",
+    "icon": "/icons/comet-sudoku.svg",
+    "shortDescription": "Solve 90 Sudoku puzzles with step-by-step hints.",
+    "longDescription": "Comet Sudoku introduces classic 9×9 Sudoku to players aged 8 to 15. Start with a row that needs just one more number, then learn to spot where a digit can go by checking the columns and boxes around it. Easy, Medium and Hard each have 30 puzzles, and you can start at any difficulty.\n\nStuck on a square? Ask for a hint to see where to look, then choose Explain to see the reasoning behind the next move. You can use as many hints as you like and still earn a star for each puzzle you solve.\n\nChoose a light or dark theme and play at your own pace. The game saves your progress automatically in this browser on this device. No account is needed.",
+    "howToUse": "1. Choose Play Easy 1 for a guided start, or open Levels to try Medium or Hard.\n2. Select an empty square and enter a digit. Use 1 to 9 exactly once in each row, column and 3×3 box.\n3. Turn on Notes to mark possible digits in a square. Turn Notes off to enter your answer.\n4. Select Hint to highlight a clue, then Explain to learn why it works. Choose Fill One if you want the game to enter the digit.\n5. Finish the puzzle to light up a star and unlock the next level in that difficulty. If you leave mid-puzzle, choose Continue when you return.",
+    "screenshots": [
+      "/screenshots/comet-sudoku-1.png",
+      "/screenshots/comet-sudoku-2.png",
+      "/screenshots/comet-sudoku-3.png"
+    ],
+    "featured": true,
+    "new": true,
+    "createdAt": "2026-12-18",
+    "updatedAt": "2026-12-18",
+    "tags": {
+      "type": ["Game", "Learning"],
+      "skills": ["Logic", "Reasoning"],
+      "difficulty": ["Beginner", "Intermediate", "Advanced"],
+      "age": ["8+", "12+"]
+    }
+  },
+  {
     "id": "word-glimpse",
     "name": "WordGlimpse",
     "subdomain": "https://word.maxithome.com/",
@@ -118,29 +143,6 @@
     }
   },
   {
-    "id": "sudoku",
-    "name": "Sudoku",
-    "subdomain": "https://victorunique.github.io/sudoku",
-    "icon": "/icons/sudoku.png",
-    "shortDescription": "The classic number placement puzzle to train logic.",
-    "longDescription": "Sudoku is the world's most popular number placement puzzle. It challenges your deduction and reasoning skills. Fill the 9x9 grid so that each row, column, and 3x3 section contains all digits from 1 to 9 without repetition.",
-    "howToUse": "1. Choose a grid cell to input a number.\n2. Use logical elimination to determine which number fits based on the existing row, column, and box numbers.\n3. Use pencil marks/notes for cell candidates if unsure.\n4. Fill the entire board correctly without exceeding the permitted mistake limit.",
-    "screenshots": [
-      "/screenshots/sudoku-1.png",
-      "/screenshots/sudoku-2.png"
-    ],
-    "featured": true,
-    "new": false,
-    "createdAt": "2024-11-01",
-    "updatedAt": "2026-12-03",
-    "tags": {
-      "type": ["Game"],
-      "skills": ["Logic", "Reasoning"],
-      "difficulty": ["Beginner", "Intermediate", "Advanced"],
-      "age": ["8+", "12+", "Adult", "Senior Friendly"]
-    }
-  },
-  {
     "id": "chess",
     "name": "Chess",
     "subdomain": "https://victorunique.github.io/chess",
@@ -183,29 +185,6 @@
       "type": ["Game"],
       "skills": ["Logic", "Reasoning", "Spatial", "Decision Making"],
       "difficulty": ["Beginner", "Intermediate", "Advanced"],
-      "age": ["8+", "12+", "Adult", "Senior Friendly"]
-    }
-  },
-  {
-    "id": "jigsaw",
-    "name": "Jigsaw",
-    "subdomain": "https://victorunique.github.io/jigsaw",
-    "icon": "/icons/jigsaw.png",
-    "shortDescription": "Relaxing visual puzzles to assemble piece by piece.",
-    "longDescription": "Jigsaw puzzles offer a relaxing cognitive workout for spatial reasoning, pattern recognition, and attention to detail. Piece together beautiful high-definition images by matching shapes, colors, and edges.",
-    "howToUse": "1. Select a puzzle image and set the number of puzzle pieces.\n2. Sort pieces by edge/border or color groups on the game board.\n3. Click and drag pieces, rotating if necessary, to connect them together.\n4. Assemble the complete picture to solve the puzzle.",
-    "screenshots": [
-      "/screenshots/jigsaw-1.png",
-      "/screenshots/jigsaw-2.png"
-    ],
-    "featured": false,
-    "new": false,
-    "createdAt": "2025-06-20",
-    "updatedAt": "2026-12-03",
-    "tags": {
-      "type": ["Game"],
-      "skills": ["Spatial", "Attention", "Reasoning"],
-      "difficulty": ["Beginner", "Intermediate"],
       "age": ["8+", "12+", "Adult", "Senior Friendly"]
     }
   },

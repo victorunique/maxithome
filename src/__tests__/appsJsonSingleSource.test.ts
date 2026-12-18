@@ -32,13 +32,46 @@ describe('apps.json schema and content validation', () => {
   it('lists the portfolio apps first when sorted by recent updates', () => {
     const apps = JSON.parse(fs.readFileSync(publicAppsJson, 'utf8'));
     const ids = sortCatalog(apps, 'date-newest').map(app => app.id);
-    expect(ids).toHaveLength(17);
+    expect(ids).toHaveLength(16);
+    expect(ids).not.toContain('jigsaw');
     expect(ids).not.toContain('flashlearn');
     expect(ids).not.toContain('land-of-endless-stories');
     expect(ids).not.toContain('word-search');
-    expect(ids.slice(0, 8)).toEqual([
-      'word-glimpse', 'family-roots', 'xherbert', 'talkdrill', 'type-orbit', 'clip-bridge', 'party-nest', 'metronome',
+    expect(ids).not.toContain('sudoku');
+    expect(ids.slice(0, 9)).toEqual([
+      'comet-sudoku', 'word-glimpse', 'family-roots', 'xherbert', 'talkdrill',
+      'type-orbit', 'clip-bridge', 'party-nest', 'metronome',
     ]);
+  });
+
+  it('replaces Sudoku with one Comet Sudoku entry and local previews', () => {
+    const apps = JSON.parse(fs.readFileSync(publicAppsJson, 'utf8'));
+    const games = apps.filter((app: { name: string }) => /sudoku/i.test(app.name));
+    expect(games).toHaveLength(1);
+    const [game] = games;
+    expect(game).toMatchObject({
+      id: 'comet-sudoku',
+      name: 'Comet Sudoku',
+      subdomain: 'https://sudoku.maxithome.com/',
+      repositoryUrl: 'https://github.com/victorunique/comet-sudoku',
+      featured: true,
+      new: true,
+      icon: '/icons/comet-sudoku.svg',
+      screenshots: [
+        '/screenshots/comet-sudoku-1.png',
+        '/screenshots/comet-sudoku-2.png',
+        '/screenshots/comet-sudoku-3.png',
+      ],
+      tags: {
+        type: ['Game', 'Learning'],
+        skills: ['Logic', 'Reasoning'],
+        difficulty: ['Beginner', 'Intermediate', 'Advanced'],
+        age: ['8+', '12+'],
+      },
+    });
+    for (const asset of [game.icon, ...game.screenshots]) {
+      expect(fs.statSync(path.join(rootDir, 'public', asset)).size).toBeGreaterThan(0);
+    }
   });
 
   it('lists WordGlimpse once with links, game and learning filters, and local previews', () => {

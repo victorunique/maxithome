@@ -160,20 +160,20 @@ This specification document outlines functional test cases at the UI and feature
 *   **Test Case ID:** FT-CARD-02
 *   **Preconditions:** User is logged out (default state, zero auth).
 *   **Steps:**
-    1. Find a card (e.g., "Sudoku").
+    1. Find a card (e.g., "Comet Sudoku").
     2. Click the Heart Bookmark button on the card.
     3. Verify heart visual state.
     4. Reload the page.
     5. Verify card state.
-*   **Expected Result:** The heart icon updates from an outline shape to a solid red/amber filled shape. The app's unique ID (`"sudoku"`) is appended to the browser's `LocalStorage` favorites array. Upon page reload, the heart icon remains in its solid filled state.
+*   **Expected Result:** The heart icon updates from an outline shape to a solid red/amber filled shape. The app's unique ID (`"comet-sudoku"`) is appended to the browser's `LocalStorage` favorites array. Upon page reload, the heart icon remains in its solid filled state.
 *   **Priority:** Critical
 
 *   **Test Case ID:** FT-CARD-03
-*   **Preconditions:** The "Favorites Only" toggle in the header is turned OFF. User has bookmarked "Sudoku" (FT-CARD-02 is completed).
+*   **Preconditions:** The "Favorites Only" toggle in the header is turned OFF. User has bookmarked "Comet Sudoku" (FT-CARD-02 is completed).
 *   **Steps:**
     1. Click the "Favorites Only" toggle to ON.
     2. Observe the directory grid.
-*   **Expected Result:** The grid dynamically filters to show only the "Sudoku" card. All other non-bookmarked apps are hidden.
+*   **Expected Result:** The grid dynamically filters to show only the "Comet Sudoku" card. All other non-bookmarked apps are hidden.
 *   **Priority:** Critical
 
 *   **Test Case ID:** FT-CARD-04
@@ -182,7 +182,7 @@ This specification document outlines functional test cases at the UI and feature
     1. Tab to an App Card.
     2. Tab to the "Launch" button.
     3. Press Enter.
-*   **Expected Result:** Focus outlines are clearly visible. Pressing Enter triggers a browser redirection to the app subdomain (e.g., `https://sudoku.maxithome.com`) opening in a new tab (`target="_blank"`), leaving the aggregator page open.
+*   **Expected Result:** Focus outlines are clearly visible. Pressing Enter triggers a browser redirection to the app subdomain (e.g., `https://sudoku.maxithome.com/`) opening in a new tab (`target="_blank"`), leaving the aggregator page open.
 *   **Priority:** Critical
 
 ---

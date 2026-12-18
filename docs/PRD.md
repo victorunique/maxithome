@@ -55,7 +55,7 @@ MaxitHome aims to be the **"Product Hunt for Cognitive Training"** by aligning w
 ### Persona A: Arthur, 72 (Retired Educator)
 *   **Goal:** Keep his mind active, improve short-term memory recall, and occupy his spare time.
 *   **Pain Points:** Finds complex tech dashboards confusing. Suffers from minor visual impairment, needing large fonts and high-contrast buttons.
-*   **How MaxitHome helps:** Simple, clean layout, font-scaling compatibility, clear category tags (e.g., "Memory", "Senior Friendly"). Arthur can bookmark games like Sudoku and Jigsaw to his personal list without setting up an account or remembering a password.
+*   **How MaxitHome helps:** Simple, clean layout, font-scaling compatibility, clear category tags (e.g., "Memory", "Senior Friendly"). Arthur can bookmark games like Comet Sudoku and Gomoku to his personal list without setting up an account or remembering a password.
 
 ### Persona B: Leo, 9 (Primary School Student)
 *   **Goal:** Play fun, engaging games that challenge his creativity and logic.

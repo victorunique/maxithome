@@ -6,13 +6,13 @@ interface AppIconProps {
   className?: string;
 }
 
+const SVG_ICONS = new Set(['clip-bridge', 'comet-sudoku', 'family-roots', 'word-glimpse']);
+
 const ICON_MAP: Record<string, React.ComponentType<{ className?: string }>> = {
   'maths-quest': Icons.Calculator,
   xherbert: Icons.Bot,
-  sudoku: Icons.Grid3X3,
   chess: Icons.Crown,
   gomoku: Icons.CircleDot,
-  jigsaw: Icons.Puzzle,
   uno: Icons.Layers,
   'match-3': Icons.Gem,
   'block-craft': Icons.Box,
@@ -26,10 +26,8 @@ const ICON_MAP: Record<string, React.ComponentType<{ className?: string }>> = {
 const BG_STYLE_MAP: Record<string, string> = {
   'maths-quest': 'bg-cyan-500/10 text-cyan-500 dark:text-cyan-400',
   xherbert: 'bg-indigo-500/10 text-indigo-500 dark:text-indigo-400',
-  sudoku: 'bg-blue-500/10 text-blue-500 dark:text-blue-400',
   chess: 'bg-yellow-500/10 text-yellow-600 dark:text-yellow-400',
   gomoku: 'bg-slate-700/10 text-slate-600 dark:text-slate-300',
-  jigsaw: 'bg-purple-500/10 text-purple-500 dark:text-purple-400',
   uno: 'bg-red-500/10 text-red-500 dark:text-red-400',
   'match-3': 'bg-pink-500/10 text-pink-500 dark:text-pink-400',
   'block-craft': 'bg-emerald-500/10 text-emerald-500 dark:text-emerald-400',
@@ -41,7 +39,7 @@ const BG_STYLE_MAP: Record<string, string> = {
 };
 
 export const AppIcon: React.FC<AppIconProps> = ({ id, className = 'w-6 h-6' }) => {
-  if (id === 'clip-bridge' || id === 'family-roots' || id === 'word-glimpse') {
+  if (SVG_ICONS.has(id)) {
     return (
       <img
         src={`/icons/${id}.svg`}

@@ -61,11 +61,11 @@ This specification document outlines integration test scenarios to validate syst
 *   **Storage Boundary:** Browser LocalStorage Namespace
 *   **Test Case ID:** IT-STORE-01
 *   **Description:** Verify data integrity and consistency of user bookmarks when writing and reading local state.
-*   **Input Data:** Actions toggling bookmarks for `"sudoku"` and `"herbert"`.
+*   **Input Data:** Actions toggling bookmarks for `"comet-sudoku"` and `"xherbert"`.
 *   **Validation Steps:**
-    1. Bookmark `"sudoku"`. Verify the key `maxithome_favorites` stores `["sudoku"]`.
-    2. Bookmark `"herbert"`. Verify the key `maxithome_favorites` updates to `["sudoku", "herbert"]`.
-    3. Un-bookmark `"sudoku"`. Verify the key updates to `["herbert"]`.
+    1. Bookmark `"comet-sudoku"`. Verify the key `maxithome_favorites` stores `["comet-sudoku"]`.
+    2. Bookmark `"xherbert"`. Verify the key `maxithome_favorites` updates to `["comet-sudoku", "xherbert"]`.
+    3. Un-bookmark `"comet-sudoku"`. Verify the key updates to `["xherbert"]`.
 *   **Expected Result:** Serialized arrays match user actions precisely. There is zero latency between UI toggle state updates and LocalStorage commits.
 *   **Priority:** Critical
 

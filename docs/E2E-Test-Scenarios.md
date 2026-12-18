@@ -56,16 +56,16 @@ This specification document outlines End-to-End (E2E) testing scenarios for Maxi
 ## 3. Journey 3: Returning User & Bookmarks Grid
 
 *   **Traceability:** `User-Flows.md` Section 2.3, `PRD.md` FR-4.0, FR-5.0
-*   **Target User:** Arthur (Senior, 72) returning to launch his bookmarked Sudoku game.
+*   **Target User:** Arthur (Senior, 72) returning to launch his bookmarked Comet Sudoku game.
 *   **Test Environment:** Standard browser viewport.
 
 ### E2E-FLOW-03: Favorites Dashboard & Offline Mode
-1.  **Start State:** User has previously bookmarked `"sudoku"` and `"gomoku"`. Browser `LocalStorage` contains `["sudoku", "gomoku"]`. User loads `/`.
+1.  **Start State:** User has previously bookmarked `"comet-sudoku"` and `"gomoku"`. Browser `LocalStorage` contains `["comet-sudoku", "gomoku"]`. User loads `/`.
 2.  **Action - Bookmarks Toggle:** User clicks the "Favorites Only" switch in the header.
-    *   *Verification:* The directory grid filters immediately to only display the two cards for "Sudoku" and "Gomoku".
+    *   *Verification:* The directory grid filters immediately to only display the two cards for "Comet Sudoku" and "Gomoku".
 3.  **Action - Remove Bookmark:** User clicks the Heart toggle on the "Gomoku" card.
-    *   *Verification:* The "Gomoku" card disappears from the grid immediately. `LocalStorage` favorites array is updated to `["sudoku"]`.
-4.  **Action - Clear All Bookmarks:** User removes the bookmark for "Sudoku".
+    *   *Verification:* The "Gomoku" card disappears from the grid immediately. `LocalStorage` favorites array is updated to `["comet-sudoku"]`.
+4.  **Action - Clear All Bookmarks:** User removes the bookmark for "Comet Sudoku".
     *   *Verification:* The grid transitions to an empty favorites view showing: *"You haven't saved any apps yet! Browse the directory and click the heart icon to save."*
 5.  **Action - Offline Operations:** User disconnects network coverage (offline simulation) and reloads the homepage.
     *   *Verification:* The service worker serves the cached HTML, CSS, and catalog metadata from `apps.json`. An offline status banner displays: *"Offline Mode - Showing cached directory."* The favorites list remains fully interactive and functional.

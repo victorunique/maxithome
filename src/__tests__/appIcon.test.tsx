@@ -3,6 +3,11 @@ import { render } from '@testing-library/react';
 import { AppIcon } from '../components/AppIcon';
 
 describe('AppIcon component', () => {
+  it('renders the original Comet Sudoku icon', () => {
+    const { container } = render(<AppIcon id="comet-sudoku" />);
+    expect(container.querySelector('img')?.getAttribute('src')).toBe('/icons/comet-sudoku.svg');
+  });
+
   it('should render icon container with correct style for talkdrill', () => {
     const { container } = render(<AppIcon id="talkdrill" className="w-6 h-6" />);
     const iconWrapper = container.firstElementChild;

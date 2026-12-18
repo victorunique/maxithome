@@ -121,6 +121,12 @@ lookup and family stories. No production family records were used.
 the United Kingdom Daily Challenge in progress, Browse Themes in dark mode
 and the saved Wales word card in My Vocabulary.
 
+[Comet Sudoku](https://sudoku.maxithome.com/) uses the original
+[comet icon](https://github.com/victorunique/comet-sudoku/blob/main/public/favicon.svg).
+The three 1600×900 screenshots were captured from the live game on 2026-12-18.
+They show Easy 1 in progress, an explained hint in Medium 1 in dark mode,
+and the Easy star map after completing seven puzzles.
+
 ---
 
 ## 7. Deployment Instructions
