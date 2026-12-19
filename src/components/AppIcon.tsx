@@ -7,6 +7,7 @@ interface AppIconProps {
 }
 
 const IMAGE_ICONS = new Map([
+  ['chess-nook', 'chess-nook.svg'],
   ['clip-bridge', 'clip-bridge.svg'],
   ['comet-sudoku', 'comet-sudoku.svg'],
   ['family-roots', 'family-roots.svg'],
@@ -18,7 +19,6 @@ const IMAGE_ICONS = new Map([
 const ICON_MAP: Record<string, React.ComponentType<{ className?: string }>> = {
   'maths-quest': Icons.Calculator,
   xherbert: Icons.Bot,
-  chess: Icons.Crown,
   uno: Icons.Layers,
   'match-3': Icons.Gem,
   'block-craft': Icons.Box,
@@ -32,7 +32,6 @@ const ICON_MAP: Record<string, React.ComponentType<{ className?: string }>> = {
 const BG_STYLE_MAP: Record<string, string> = {
   'maths-quest': 'bg-cyan-500/10 text-cyan-500 dark:text-cyan-400',
   xherbert: 'bg-indigo-500/10 text-indigo-500 dark:text-indigo-400',
-  chess: 'bg-yellow-500/10 text-yellow-600 dark:text-yellow-400',
   uno: 'bg-red-500/10 text-red-500 dark:text-red-400',
   'match-3': 'bg-pink-500/10 text-pink-500 dark:text-pink-400',
   'block-craft': 'bg-emerald-500/10 text-emerald-500 dark:text-emerald-400',

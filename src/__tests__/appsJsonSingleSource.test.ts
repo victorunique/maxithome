@@ -39,10 +39,37 @@ describe('apps.json schema and content validation', () => {
     expect(ids).not.toContain('word-search');
     expect(ids).not.toContain('sudoku');
     expect(ids).not.toContain('gomoku');
-    expect(ids.slice(0, 11)).toEqual([
-      'jolly-blocks', 'gomoku-arena', 'comet-sudoku', 'word-glimpse', 'family-roots', 'xherbert', 'talkdrill',
-      'type-orbit', 'clip-bridge', 'party-nest', 'metronome',
+    expect(ids).not.toContain('chess');
+    expect(ids.slice(0, 12)).toEqual([
+      'chess-nook', 'jolly-blocks', 'gomoku-arena', 'comet-sudoku', 'word-glimpse', 'family-roots',
+      'xherbert', 'talkdrill', 'type-orbit', 'clip-bridge', 'party-nest', 'metronome',
     ]);
+  });
+
+  it('replaces Chess with one Chess Nook entry and local previews', () => {
+    const apps = JSON.parse(fs.readFileSync(publicAppsJson, 'utf8'));
+    const games = apps.filter((app: { name: string }) => /chess/i.test(app.name));
+    expect(games).toHaveLength(1);
+    const [game] = games;
+    expect(game).toMatchObject({
+      id: 'chess-nook',
+      name: 'Chess Nook',
+      subdomain: 'https://chess.maxithome.com/',
+      repositoryUrl: 'https://github.com/victorunique/chess-nook',
+      featured: true,
+      new: true,
+      icon: '/icons/chess-nook.svg',
+      screenshots: [
+        '/screenshots/chess-nook-1.jpg',
+        '/screenshots/chess-nook-2.png',
+        '/screenshots/chess-nook-3.png',
+      ],
+      tags: { type: ['Game'] },
+    });
+    expect(game.howToUse.split('\n')).toHaveLength(5);
+    for (const asset of [game.icon, ...game.screenshots]) {
+      expect(fs.statSync(path.join(rootDir, 'public', asset)).size).toBeGreaterThan(0);
+    }
   });
 
   it('lists Jolly Blocks once with its game, repository and local previews', () => {

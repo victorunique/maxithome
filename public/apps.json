@@ -1,5 +1,30 @@
 [
   {
+    "id": "chess-nook",
+    "name": "Chess Nook",
+    "subdomain": "https://chess.maxithome.com/",
+    "repositoryUrl": "https://github.com/victorunique/chess-nook",
+    "icon": "/icons/chess-nook.svg",
+    "shortDescription": "Play untimed chess against the computer or a friend.",
+    "longDescription": "Take your time over each move in Chess Nook. Play against the computer on Easy, Medium or Hard, or share a screen with a friend. If you pass the device back and forth, the board can turn to face the next player after each move.\n\nSelect a piece to see where it can go. Against the computer, try Hint for a suggested move or Undo to explore a different line. In a two-player game, both players must agree to take back a move.\n\nChess Nook saves your unfinished game, scores and past games in this browser without an account. Open History to replay a game one move at a time and see where a checkmate began to take shape.",
+    "howToUse": "1. Choose Play Computer and a difficulty, or select Two Players to share one device.\n2. Choose your colour and select Start Game. White moves first.\n3. Select a piece, then select a highlighted square to move it. You can also drag the piece to its destination.\n4. Protect your king and try to checkmate your opponent. If you get stuck against the computer, select Hint to see a suggested move.\n5. Choose Resume Game to continue an unfinished game in the same browser, or open History to replay a finished game.",
+    "screenshots": [
+      "/screenshots/chess-nook-1.jpg",
+      "/screenshots/chess-nook-2.png",
+      "/screenshots/chess-nook-3.png"
+    ],
+    "featured": true,
+    "new": true,
+    "createdAt": "2026-12-19",
+    "updatedAt": "2026-12-19",
+    "tags": {
+      "type": ["Game"],
+      "skills": ["Logic", "Reasoning", "Spatial", "Executive Function", "Decision Making"],
+      "difficulty": ["Beginner", "Intermediate", "Advanced"],
+      "age": ["8+", "12+", "Adult", "Senior Friendly"]
+    }
+  },
+  {
     "id": "jolly-blocks",
     "name": "Jolly Blocks",
     "subdomain": "https://jolly-blocks.maxithome.com/",
@@ -190,29 +215,6 @@
       "skills": ["Logic", "Reasoning", "Spatial", "Executive Function", "Creativity"],
       "difficulty": ["Beginner", "Intermediate", "Advanced"],
       "age": ["12+", "Adult"]
-    }
-  },
-  {
-    "id": "chess",
-    "name": "Chess",
-    "subdomain": "https://victorunique.github.io/chess",
-    "icon": "/icons/chess.png",
-    "shortDescription": "The ultimate game of strategy and foresight.",
-    "longDescription": "Chess is the ancient game of strategy, tactics, and cognitive foresight. Exercise spatial reasoning and decision-making capabilities by planning multi-step strategies, defending your king, and checkmating the opponent.",
-    "howToUse": "1. Select a piece to see its valid legal moves on the board.\n2. Take turns moving pieces to control the center, capture opponent pieces, and protect your own.\n3. Anticipate your opponent's response and plan your moves multiple turns in advance.\n4. Deliver checkmate to the opponent's king to win the game.",
-    "screenshots": [
-      "/screenshots/chess-1.png",
-      "/screenshots/chess-2.png"
-    ],
-    "featured": false,
-    "new": false,
-    "createdAt": "2024-12-15",
-    "updatedAt": "2026-12-03",
-    "tags": {
-      "type": ["Game"],
-      "skills": ["Logic", "Reasoning", "Spatial", "Executive Function", "Decision Making"],
-      "difficulty": ["Beginner", "Intermediate", "Advanced"],
-      "age": ["8+", "12+", "Adult", "Senior Friendly"]
     }
   },
   {

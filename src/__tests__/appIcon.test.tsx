@@ -4,6 +4,7 @@ import { AppIcon } from '../components/AppIcon';
 
 describe('AppIcon component', () => {
   it.each([
+    ['chess-nook', 'svg'],
     ['comet-sudoku', 'svg'],
     ['gomoku-arena', 'svg'],
     ['jolly-blocks', 'png'],
