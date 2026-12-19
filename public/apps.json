@@ -1,5 +1,30 @@
 [
   {
+    "id": "jolly-blocks",
+    "name": "Jolly Blocks",
+    "subdomain": "https://jolly-blocks.maxithome.com/",
+    "repositoryUrl": "https://github.com/victorunique/jolly-blocks",
+    "icon": "/icons/jolly-blocks.png",
+    "shortDescription": "Rotate and stack falling blocks to clear rows.",
+    "longDescription": "In Jolly Blocks, eight different shapes fall onto a board nine squares wide. Fill a row to clear it and make room for the next piece. You go up a level every eight rows.\n\nThe Next panel shows the next two pieces. Spot a narrow gap forming? Save a straight piece in Hold and turn it upright when you need it.\n\nChoose Easy, Normal, Hard or Expert. Each difficulty has its own leaderboard, so family members can take turns with different nicknames and compare scores in the same browser. You can resume an unfinished game without an account and play offline once the game has finished downloading.",
+    "howToUse": "1. Enter a nickname or keep Player, choose a difficulty and select Play.\n2. Slide left or right on the board to move a piece. Tap to rotate it clockwise. On a keyboard, use the left and right arrows to move and Z or X to rotate.\n3. Check the dotted outline to see where the piece will land. Select Hold or press C to save it for later or swap it with the piece in Hold.\n4. Slide down to lower the piece one step at a time. Select Drop or press the space bar to land it immediately.\n5. Fill all nine squares in a row to clear it. Keep the top of the board free so the next piece can enter.",
+    "screenshots": [
+      "/screenshots/jolly-blocks-1.jpg",
+      "/screenshots/jolly-blocks-2.png",
+      "/screenshots/jolly-blocks-3.jpg"
+    ],
+    "featured": true,
+    "new": true,
+    "createdAt": "2026-12-19",
+    "updatedAt": "2026-12-19",
+    "tags": {
+      "type": ["Game"],
+      "skills": ["Spatial", "Processing Speed", "Attention", "Decision Making"],
+      "difficulty": ["Beginner", "Intermediate", "Advanced"],
+      "age": ["8+", "12+", "Adult"]
+    }
+  },
+  {
     "id": "gomoku-arena",
     "name": "Gomoku Arena",
     "subdomain": "https://gomoku.maxithome.com/",

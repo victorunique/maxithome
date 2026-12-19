@@ -6,7 +6,14 @@ interface AppIconProps {
   className?: string;
 }
 
-const SVG_ICONS = new Set(['clip-bridge', 'comet-sudoku', 'family-roots', 'gomoku-arena', 'word-glimpse']);
+const IMAGE_ICONS = new Map([
+  ['clip-bridge', 'clip-bridge.svg'],
+  ['comet-sudoku', 'comet-sudoku.svg'],
+  ['family-roots', 'family-roots.svg'],
+  ['gomoku-arena', 'gomoku-arena.svg'],
+  ['jolly-blocks', 'jolly-blocks.png'],
+  ['word-glimpse', 'word-glimpse.svg'],
+]);
 
 const ICON_MAP: Record<string, React.ComponentType<{ className?: string }>> = {
   'maths-quest': Icons.Calculator,
@@ -37,10 +44,11 @@ const BG_STYLE_MAP: Record<string, string> = {
 };
 
 export const AppIcon: React.FC<AppIconProps> = ({ id, className = 'w-6 h-6' }) => {
-  if (SVG_ICONS.has(id)) {
+  const image = IMAGE_ICONS.get(id);
+  if (image) {
     return (
       <img
-        src={`/icons/${id}.svg`}
+        src={`/icons/${image}`}
         alt=""
         className="w-14 h-14 shrink-0 rounded-xl transition-transform duration-300 group-hover:scale-110"
       />

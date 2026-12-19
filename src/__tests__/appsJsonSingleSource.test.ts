@@ -32,17 +32,40 @@ describe('apps.json schema and content validation', () => {
   it('lists the portfolio apps first when sorted by recent updates', () => {
     const apps = JSON.parse(fs.readFileSync(publicAppsJson, 'utf8'));
     const ids = sortCatalog(apps, 'date-newest').map(app => app.id);
-    expect(ids).toHaveLength(16);
+    expect(ids).toHaveLength(17);
     expect(ids).not.toContain('jigsaw');
     expect(ids).not.toContain('flashlearn');
     expect(ids).not.toContain('land-of-endless-stories');
     expect(ids).not.toContain('word-search');
     expect(ids).not.toContain('sudoku');
     expect(ids).not.toContain('gomoku');
-    expect(ids.slice(0, 10)).toEqual([
-      'gomoku-arena', 'comet-sudoku', 'word-glimpse', 'family-roots', 'xherbert', 'talkdrill',
+    expect(ids.slice(0, 11)).toEqual([
+      'jolly-blocks', 'gomoku-arena', 'comet-sudoku', 'word-glimpse', 'family-roots', 'xherbert', 'talkdrill',
       'type-orbit', 'clip-bridge', 'party-nest', 'metronome',
     ]);
+  });
+
+  it('lists Jolly Blocks once with its game, repository and local previews', () => {
+    const apps = JSON.parse(fs.readFileSync(publicAppsJson, 'utf8'));
+    const entries = apps.filter((app: { id: string }) => app.id === 'jolly-blocks');
+    expect(entries).toHaveLength(1);
+    const [game] = entries;
+    expect(game).toMatchObject({
+      name: 'Jolly Blocks',
+      subdomain: 'https://jolly-blocks.maxithome.com/',
+      repositoryUrl: 'https://github.com/victorunique/jolly-blocks',
+      icon: '/icons/jolly-blocks.png',
+      screenshots: [
+        '/screenshots/jolly-blocks-1.jpg',
+        '/screenshots/jolly-blocks-2.png',
+        '/screenshots/jolly-blocks-3.jpg',
+      ],
+      tags: { type: ['Game'] },
+    });
+    expect(game.howToUse.split('\n')).toHaveLength(5);
+    for (const asset of [game.icon, ...game.screenshots]) {
+      expect(fs.statSync(path.join(rootDir, 'public', asset)).size).toBeGreaterThan(0);
+    }
   });
 
   it('replaces Gomoku with one Gomoku Arena entry and local previews', () => {

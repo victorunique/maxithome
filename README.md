@@ -133,6 +133,12 @@ The three 1600×900 screenshots were captured from the live game on 2026-12-18.
 They show a hint in a two-player game, the computer opponent settings and
 a diagonal win in dark mode.
 
+[Jolly Blocks](https://jolly-blocks.maxithome.com/) uses the original
+[512×512 app icon](https://github.com/victorunique/jolly-blocks/blob/main/public/icons/icon-512.png).
+The first and third images show the start menu and How to play screen captured
+from the live game on 2026-12-19. The second image is the game's
+[desktop design preview](https://github.com/victorunique/jolly-blocks/blob/main/docs/assets/ui-ux/desktop.png).
+
 ---
 
 ## 7. Deployment Instructions
