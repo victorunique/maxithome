@@ -1,5 +1,30 @@
 [
   {
+    "id": "orchard-chimes",
+    "name": "Orchard Chimes",
+    "subdomain": "https://orchard-chimes.maxithome.com/",
+    "repositoryUrl": "https://github.com/victorunique/orchard-chimes",
+    "icon": "/icons/orchard-chimes.png",
+    "shortDescription": "Match fruit and hear each cascade play a tune.",
+    "longDescription": "Line up three apples and listen for the first chime. If the pears that fall into the gaps make another match, the melody climbs a note. Take your time planning each swap on the 7×7 board. Your moves are limited, but there’s no timer.\n\nMatch four fruits in a line to make a Wind Chime. Save it until a Fruit Bomb lands beside it, then swap the two to clear three rows and three columns at once.\n\nStart with 12 guided levels in Adventure, play wave after wave in Endless or try the Daily Challenge. Up to five players can keep their progress and scores separately in the same browser without an account.",
+    "howToUse": "1. Choose Adventure, select Level 1 and press Play. Collect nine apples in 16 moves.\n2. Tap two neighbouring fruits or drag one onto the other to swap them. Line up at least three of the same fruit across or down.\n3. Watch the fruit fall into the gaps. Any new matches clear automatically without costing another move.\n4. Try lining up four fruits to make a Wind Chime or five to make a Rainbow Fruit.\n5. Open How to play and choose Practise a combo to try the Wind Chime and Fruit Bomb together.",
+    "screenshots": [
+      "/screenshots/orchard-chimes-1.jpg",
+      "/screenshots/orchard-chimes-2.jpg",
+      "/screenshots/orchard-chimes-3.jpg"
+    ],
+    "featured": true,
+    "new": true,
+    "createdAt": "2026-12-20",
+    "updatedAt": "2026-12-20",
+    "tags": {
+      "type": ["Game"],
+      "skills": ["Spatial", "Attention", "Reasoning", "Decision Making"],
+      "difficulty": ["Beginner", "Intermediate", "Advanced"],
+      "age": ["8+", "12+", "Adult", "Senior Friendly"]
+    }
+  },
+  {
     "id": "chess-nook",
     "name": "Chess Nook",
     "subdomain": "https://chess.maxithome.com/",
@@ -236,29 +261,6 @@
     "tags": {
       "type": ["Game"],
       "skills": ["Attention", "Executive Function", "Decision Making"],
-      "difficulty": ["Beginner", "Intermediate", "Advanced"],
-      "age": ["8+", "12+", "Adult", "Senior Friendly"]
-    }
-  },
-  {
-    "id": "match-3",
-    "name": "Match-3",
-    "subdomain": "https://victorunique.github.io/match-3",
-    "icon": "/icons/match-3.png",
-    "shortDescription": "Addictive pattern matching and puzzle solving.",
-    "longDescription": "Match-3 puzzles challenge pattern recognition, spatial awareness, and planning skills. Swap adjacent gems on the grid to align lines of three or more identical shapes, triggering chain reactions and scoring combos.",
-    "howToUse": "1. Look for groups of similar gems on the board.\n2. Click and drag or tap two adjacent gems to swap their positions.\n3. Make swaps that create a row or column of 3 or more matching gems to clear them.\n4. Achieve target scores or clear specific obstacles within a limited number of moves.",
-    "screenshots": [
-      "/screenshots/match-3-1.png",
-      "/screenshots/match-3-2.png"
-    ],
-    "featured": false,
-    "new": false,
-    "createdAt": "2025-08-01",
-    "updatedAt": "2026-12-03",
-    "tags": {
-      "type": ["Game"],
-      "skills": ["Spatial", "Attention", "Reasoning", "Decision Making"],
       "difficulty": ["Beginner", "Intermediate", "Advanced"],
       "age": ["8+", "12+", "Adult", "Senior Friendly"]
     }

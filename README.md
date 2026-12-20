@@ -139,6 +139,12 @@ The first and third images show the start menu and How to play screen captured
 from the live game on 2026-12-19. The second image is the game's
 [desktop design preview](https://github.com/victorunique/jolly-blocks/blob/main/docs/assets/ui-ux/desktop.png).
 
+[Orchard Chimes](https://orchard-chimes.maxithome.com/) uses the original
+[512×512 app icon](https://github.com/victorunique/orchard-chimes/blob/main/public/assets/brand/icon-512.png).
+The three 1280×720 screenshots were captured from the live game on 2026-12-20.
+They show the main menu, Adventure Level 1 and the Wind Chime and Fruit Bomb
+practice puzzle.
+
 ---
 
 ## 7. Deployment Instructions

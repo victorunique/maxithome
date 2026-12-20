@@ -8,6 +8,7 @@ describe('AppIcon component', () => {
     ['comet-sudoku', 'svg'],
     ['gomoku-arena', 'svg'],
     ['jolly-blocks', 'png'],
+    ['orchard-chimes', 'png'],
   ])('renders the original %s icon', (id, extension) => {
     const { container } = render(<AppIcon id={id} />);
     expect(container.querySelector('img')?.getAttribute('src')).toBe(`/icons/${id}.${extension}`);

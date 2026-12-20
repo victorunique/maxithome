@@ -40,10 +40,40 @@ describe('apps.json schema and content validation', () => {
     expect(ids).not.toContain('sudoku');
     expect(ids).not.toContain('gomoku');
     expect(ids).not.toContain('chess');
-    expect(ids.slice(0, 12)).toEqual([
-      'chess-nook', 'jolly-blocks', 'gomoku-arena', 'comet-sudoku', 'word-glimpse', 'family-roots',
+    expect(ids).not.toContain('match-3');
+    expect(ids.slice(0, 13)).toEqual([
+      'orchard-chimes', 'chess-nook', 'jolly-blocks', 'gomoku-arena', 'comet-sudoku',
+      'word-glimpse', 'family-roots',
       'xherbert', 'talkdrill', 'type-orbit', 'clip-bridge', 'party-nest', 'metronome',
     ]);
+  });
+
+  it('replaces Match-3 with one Orchard Chimes entry and local previews', () => {
+    const apps = JSON.parse(fs.readFileSync(publicAppsJson, 'utf8'));
+    const games = apps.filter((app: { id: string; name: string }) =>
+      app.id === 'orchard-chimes' || ['Orchard Chimes', 'Match-3'].includes(app.name)
+    );
+    expect(games).toHaveLength(1);
+    const [game] = games;
+    expect(game).toMatchObject({
+      id: 'orchard-chimes',
+      name: 'Orchard Chimes',
+      subdomain: 'https://orchard-chimes.maxithome.com/',
+      repositoryUrl: 'https://github.com/victorunique/orchard-chimes',
+      featured: true,
+      new: true,
+      icon: '/icons/orchard-chimes.png',
+      screenshots: [
+        '/screenshots/orchard-chimes-1.jpg',
+        '/screenshots/orchard-chimes-2.jpg',
+        '/screenshots/orchard-chimes-3.jpg',
+      ],
+      tags: { type: ['Game'] },
+    });
+    expect(game.howToUse.split('\n')).toHaveLength(5);
+    for (const asset of [game.icon, ...game.screenshots]) {
+      expect(fs.statSync(path.join(rootDir, 'public', asset)).size).toBeGreaterThan(0);
+    }
   });
 
   it('replaces Chess with one Chess Nook entry and local previews', () => {
