@@ -130,18 +130,18 @@
     "subdomain": "https://word.maxithome.com/",
     "repositoryUrl": "https://github.com/victorunique/word-glimpse",
     "icon": "/icons/word-glimpse.svg",
-    "shortDescription": "Find hidden words and save them for review.",
-    "longDescription": "WordGlimpse is a British English word search game. Try the Daily Challenge, mix and match 50 built-in themes or turn your own word list into a puzzle. Five difficulty levels range from a 6×6 grid with words running right or down to a 15×15 grid with words in all eight directions.\n\nPlay Classic for a personal best, take your time in Zen with unlimited hints or race the clock in Time Trial. Select a word you've found to see its meaning and an example sentence, then save it to My Vocabulary for later review.\n\nNo account is needed. Progress and saved words stay on your device. Once offline setup is complete, you can play built-in puzzles without an internet connection.",
-    "howToUse": "1. Pick a difficulty for the Daily Challenge, or open Browse Themes to choose a mode, difficulty and one or more themes.\n2. Look for a word from the list. Drag from its first letter to its last, or tap the two ends in spelling order.\n3. Select a crossed-out word to open its word card. Choose Save Word to add it to My Vocabulary, then close the card and select Resume.\n4. Find all the words to finish the puzzle and review them under Review Words.\n5. To practise your own vocabulary, open My Word Lists and paste words or import a TXT, CSV or JSON file.",
+    "shortDescription": "Find hidden words and build your British English vocabulary.",
+    "longDescription": "Play a British English word search with a new theme every day. Mix and match 50 built-in themes or turn your own word list into a puzzle. Five difficulty levels range from a 6×6 grid for beginners to a 15×15 grid with words hidden in all eight directions.\n\nAim for a personal best in Classic, relax with unlimited hints in Zen or try the stopwatch or countdown in Time Trial. Each word you find gets a coloured highlight. Open its word card to hear it pronounced or save it to My Vocabulary. Cards also show definitions and example sentences where available.\n\nNo account is needed. Your progress and saved words stay on your device. Once offline setup is complete, you can play built-in puzzles without an internet connection.",
+    "howToUse": "1. Choose a difficulty and play today’s Daily Challenge, or select Browse Themes to pick a mode and one or more themes.\n2. Drag from the first letter of a word to the last, or tap those two letters in order. With a keyboard, use the arrow keys and Enter.\n3. Select a crossed-out word to open its card. Choose Listen to hear it or Save Word to keep it. Close the card and select Resume to continue.\n4. Finish the puzzle and select Review Words, or open Vocab to revisit saved words at any time.\n5. To practise your own words, open My Word Lists and paste a list or import a TXT, CSV or JSON file.",
     "screenshots": [
-      "/screenshots/word-glimpse-1.png",
-      "/screenshots/word-glimpse-2.png",
-      "/screenshots/word-glimpse-3.png"
+      "/screenshots/word-glimpse-1.jpg",
+      "/screenshots/word-glimpse-2.jpg",
+      "/screenshots/word-glimpse-3.jpg"
     ],
     "featured": true,
     "new": true,
     "createdAt": "2026-12-18",
-    "updatedAt": "2026-12-18",
+    "updatedAt": "2026-12-20",
     "tags": {
       "type": ["Game", "Learning"],
       "skills": ["Language", "Focus", "Attention"],

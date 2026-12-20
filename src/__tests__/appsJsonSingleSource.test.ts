@@ -42,8 +42,8 @@ describe('apps.json schema and content validation', () => {
     expect(ids).not.toContain('chess');
     expect(ids).not.toContain('match-3');
     expect(ids.slice(0, 13)).toEqual([
-      'orchard-chimes', 'chess-nook', 'jolly-blocks', 'gomoku-arena', 'comet-sudoku',
-      'word-glimpse', 'family-roots',
+      'orchard-chimes', 'word-glimpse', 'chess-nook', 'jolly-blocks', 'gomoku-arena',
+      'comet-sudoku', 'family-roots',
       'xherbert', 'talkdrill', 'type-orbit', 'clip-bridge', 'party-nest', 'metronome',
     ]);
   });
@@ -195,9 +195,9 @@ describe('apps.json schema and content validation', () => {
       new: true,
       icon: '/icons/word-glimpse.svg',
       screenshots: [
-        '/screenshots/word-glimpse-1.png',
-        '/screenshots/word-glimpse-2.png',
-        '/screenshots/word-glimpse-3.png',
+        '/screenshots/word-glimpse-1.jpg',
+        '/screenshots/word-glimpse-2.jpg',
+        '/screenshots/word-glimpse-3.jpg',
       ],
       tags: {
         type: ['Game', 'Learning'],

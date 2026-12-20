@@ -117,9 +117,9 @@ lookup and family stories. No production family records were used.
 
 [WordGlimpse](https://word.maxithome.com/) uses the original SVG icon from its
 [source repository](https://github.com/victorunique/word-glimpse). The three
-1600×900 screenshots were captured from the live game on 2026-12-18. They show
-the United Kingdom Daily Challenge in progress, Browse Themes in dark mode
-and the saved Wales word card in My Vocabulary.
+1600×900 screenshots were captured from the live game on 2026-12-20. They show
+the Computer Science Daily Challenge with six words found, the illustrated
+home screen with Quick Play and the saved Shamrock card in My Vocabulary.
 
 [Comet Sudoku](https://sudoku.maxithome.com/) uses the original
 [comet icon](https://github.com/victorunique/comet-sudoku/blob/main/public/favicon.svg).
