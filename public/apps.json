@@ -1,5 +1,30 @@
 [
   {
+    "id": "prism-rally",
+    "name": "Prism Rally",
+    "subdomain": "https://prism-rally.maxithome.com/",
+    "repositoryUrl": "https://github.com/victorunique/prism-rally",
+    "icon": "/icons/prism-rally.svg",
+    "shortDescription": "Match colours and numbers to play your last card first.",
+    "longDescription": "There’s a blue 4 on the table. Play a green 4 to change the colour, or use a blue Skip to stop the next player from going out. Keep an eye on how many cards each opponent has left as you plan your next move.\n\nQuick Play deals you seven cards against three computer opponents, with no turn timer. In Custom Game, choose two to four opponents, set each player’s difficulty and try a score match across several rounds. Daily Deal lets you replay the same opening hand and see how a different first move changes the game.",
+    "howToUse": "1. Choose Quick Play to start a round, or try How to Play for a guided practice hand.\n2. Tap a card that matches the current colour, number or action symbol. Play a Wild to choose a new colour.\n3. If you have no match, tap Draw. You can play the new card straight away if it fits.\n4. Tap Hint for a suggested move and a short explanation.\n5. With one card left, Auto Call says “Rally!” for you by default. Be the first to empty your hand to win the round.",
+    "screenshots": [
+      "/screenshots/prism-rally-1.jpg",
+      "/screenshots/prism-rally-2.jpg",
+      "/screenshots/prism-rally-3.jpg"
+    ],
+    "featured": true,
+    "new": true,
+    "createdAt": "2026-12-20",
+    "updatedAt": "2026-12-20",
+    "tags": {
+      "type": ["Game"],
+      "skills": ["Attention", "Executive Function", "Decision Making"],
+      "difficulty": ["Beginner", "Intermediate", "Advanced"],
+      "age": ["8+", "12+", "Adult", "Senior Friendly"]
+    }
+  },
+  {
     "id": "orchard-chimes",
     "name": "Orchard Chimes",
     "subdomain": "https://orchard-chimes.maxithome.com/",
@@ -240,29 +265,6 @@
       "skills": ["Logic", "Reasoning", "Spatial", "Executive Function", "Creativity"],
       "difficulty": ["Beginner", "Intermediate", "Advanced"],
       "age": ["12+", "Adult"]
-    }
-  },
-  {
-    "id": "uno",
-    "name": "Uno",
-    "subdomain": "https://victorunique.github.io/uno",
-    "icon": "/icons/uno.png",
-    "shortDescription": "Match colours and numbers, then plan your action cards to outplay the AI.",
-    "longDescription": "Uno is a turn-based card matching game that involves attention, cognitive flexibility, and decision-making. Match cards by color or number, and play action cards strategically to empty your hand before other players.",
-    "howToUse": "1. Draw 7 cards to begin. A card is flipped from the draw pile.\n2. Match the top card of the discard pile by color, number, or symbol on your turn.\n3. Use action cards (Skip, Reverse, Draw Two, Wild) to disrupt opponent progress.\n4. Press the 'UNO' button when you have exactly one card left in your hand.",
-    "screenshots": [
-      "/screenshots/uno-1.png",
-      "/screenshots/uno-2.png"
-    ],
-    "featured": false,
-    "new": false,
-    "createdAt": "2025-07-15",
-    "updatedAt": "2026-12-03",
-    "tags": {
-      "type": ["Game"],
-      "skills": ["Attention", "Executive Function", "Decision Making"],
-      "difficulty": ["Beginner", "Intermediate", "Advanced"],
-      "age": ["8+", "12+", "Adult", "Senior Friendly"]
     }
   },
   {

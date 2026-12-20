@@ -145,6 +145,12 @@ The three 1280×720 screenshots were captured from the live game on 2026-12-20.
 They show the main menu, Adventure Level 1 and the Wind Chime and Fruit Bomb
 practice puzzle.
 
+[Prism Rally](https://prism-rally.maxithome.com/) uses the original
+[SVG app icon](https://github.com/victorunique/prism-rally/blob/main/public/assets/brand/mark.svg).
+The three 1600×900 screenshots were captured from the live game on 2026-12-20.
+They show a Quick Play turn with a blue 4 on the table, the home screen and
+the first matching exercise in How to Play.
+
 ---
 
 ## 7. Deployment Instructions

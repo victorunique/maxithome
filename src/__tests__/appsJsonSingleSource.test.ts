@@ -41,11 +41,40 @@ describe('apps.json schema and content validation', () => {
     expect(ids).not.toContain('gomoku');
     expect(ids).not.toContain('chess');
     expect(ids).not.toContain('match-3');
-    expect(ids.slice(0, 13)).toEqual([
-      'orchard-chimes', 'word-glimpse', 'chess-nook', 'jolly-blocks', 'gomoku-arena',
+    expect(ids).not.toContain('uno');
+    expect(ids.slice(0, 14)).toEqual([
+      'prism-rally', 'orchard-chimes', 'word-glimpse', 'chess-nook', 'jolly-blocks', 'gomoku-arena',
       'comet-sudoku', 'family-roots',
       'xherbert', 'talkdrill', 'type-orbit', 'clip-bridge', 'party-nest', 'metronome',
     ]);
+  });
+
+  it('replaces Uno with one Prism Rally entry and local previews', () => {
+    const apps = JSON.parse(fs.readFileSync(publicAppsJson, 'utf8'));
+    const games = apps.filter((app: { id: string; name: string }) =>
+      app.id === 'prism-rally' || ['Prism Rally', 'Uno'].includes(app.name)
+    );
+    expect(games).toHaveLength(1);
+    const [game] = games;
+    expect(game).toMatchObject({
+      id: 'prism-rally',
+      name: 'Prism Rally',
+      subdomain: 'https://prism-rally.maxithome.com/',
+      repositoryUrl: 'https://github.com/victorunique/prism-rally',
+      featured: true,
+      new: true,
+      icon: '/icons/prism-rally.svg',
+      screenshots: [
+        '/screenshots/prism-rally-1.jpg',
+        '/screenshots/prism-rally-2.jpg',
+        '/screenshots/prism-rally-3.jpg',
+      ],
+      tags: { type: ['Game'] },
+    });
+    expect(game.howToUse.split('\n')).toHaveLength(5);
+    for (const asset of [game.icon, ...game.screenshots]) {
+      expect(fs.statSync(path.join(rootDir, 'public', asset)).size).toBeGreaterThan(0);
+    }
   });
 
   it('replaces Match-3 with one Orchard Chimes entry and local previews', () => {

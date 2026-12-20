@@ -14,13 +14,13 @@ const IMAGE_ICONS = new Map([
   ['gomoku-arena', 'gomoku-arena.svg'],
   ['jolly-blocks', 'jolly-blocks.png'],
   ['orchard-chimes', 'orchard-chimes.png'],
+  ['prism-rally', 'prism-rally.svg'],
   ['word-glimpse', 'word-glimpse.svg'],
 ]);
 
 const ICON_MAP: Record<string, React.ComponentType<{ className?: string }>> = {
   'maths-quest': Icons.Calculator,
   xherbert: Icons.Bot,
-  uno: Icons.Layers,
   'block-craft': Icons.Box,
   'sky-scape': Icons.Plane,
   talkdrill: Icons.Speech,
@@ -32,7 +32,6 @@ const ICON_MAP: Record<string, React.ComponentType<{ className?: string }>> = {
 const BG_STYLE_MAP: Record<string, string> = {
   'maths-quest': 'bg-cyan-500/10 text-cyan-500 dark:text-cyan-400',
   xherbert: 'bg-indigo-500/10 text-indigo-500 dark:text-indigo-400',
-  uno: 'bg-red-500/10 text-red-500 dark:text-red-400',
   'block-craft': 'bg-emerald-500/10 text-emerald-500 dark:text-emerald-400',
   'sky-scape': 'bg-sky-500/10 text-sky-500 dark:text-sky-400',
   talkdrill: 'bg-blue-600/10 text-blue-600 dark:text-blue-400',
