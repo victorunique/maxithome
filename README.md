@@ -129,9 +129,9 @@ and the Easy star map after completing seven puzzles.
 
 [Gomoku Arena](https://gomoku.maxithome.com/) uses the inline SVG favicon from
 its [source repository](https://github.com/victorunique/gomoku-arena/blob/main/index.html).
-The three 1600×900 screenshots were captured from the live game on 2026-12-18.
-They show a hint in a two-player game, the computer opponent settings and
-a diagonal win in dark mode.
+The three 1600×900 screenshots were captured from the live game on 2026-12-20.
+They show a hint in a two-player game, the computer opponent settings and a
+diagonal win from H8 to L12 on the new honey-coloured board.
 
 [Jolly Blocks](https://jolly-blocks.maxithome.com/) uses the original
 [512×512 app icon](https://github.com/victorunique/jolly-blocks/blob/main/public/icons/icon-512.png).

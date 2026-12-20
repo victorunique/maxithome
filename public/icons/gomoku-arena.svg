@@ -1,10 +1,10 @@
 <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'>
-  <rect width='32' height='32' rx='8' fill='#0D102B'/>
-  <circle cx='9' cy='23' r='3' fill='#37F4ED'/>
-  <circle cx='16' cy='16' r='3' fill='#37F4ED'/>
-  <circle cx='23' cy='9' r='3' fill='#37F4ED'/>
-  <circle cx='9' cy='16' r='2' fill='#8F9CD8'/>
-  <circle cx='16' cy='23' r='2' fill='#8F9CD8'/>
-  <circle cx='16' cy='9' r='2' fill='#8F9CD8'/>
-  <circle cx='23' cy='16' r='2' fill='#8F9CD8'/>
+  <rect width='32' height='32' rx='8' fill='#F3D59E' stroke='#6B442A' stroke-width='2.5'/>
+  <circle cx='9' cy='23' r='3.5' fill='#D9481E'/>
+  <circle cx='16' cy='16' r='3.5' fill='#D9481E'/>
+  <circle cx='23' cy='9' r='3.5' fill='#D9481E'/>
+  <circle cx='9' cy='16' r='2.3' fill='#1875C7'/>
+  <circle cx='16' cy='23' r='2.3' fill='#1875C7'/>
+  <circle cx='16' cy='9' r='2.3' fill='#1875C7'/>
+  <circle cx='23' cy='16' r='2.3' fill='#1875C7'/>
 </svg>
