@@ -222,14 +222,11 @@ export const AppDetailView: React.FC<AppDetailViewProps> = ({
                     </a>
                   </div>
                 )}
-                <div>
-                  <span className="text-warm-muted-light dark:text-warm-muted-dark block mb-1">Infrastructure</span>
-                  <span className="font-semibold text-warm-text-light dark:text-warm-text-dark">Independent Subdomain Redirect</span>
-                </div>
                 <div className="flex items-center space-x-2">
                   <Calendar className="w-4 h-4 text-warm-muted-light dark:text-warm-muted-dark" />
                   <span className="text-warm-muted-light dark:text-warm-muted-dark">
                     Last Updated: {new Date(app.updatedAt).toLocaleDateString('en-GB', {
+                      day: 'numeric',
                       month: 'long',
                       year: 'numeric',
                       timeZone: 'UTC',

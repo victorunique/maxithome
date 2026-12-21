@@ -446,5 +446,27 @@ describe('apps.json schema and content validation', () => {
       expect(fs.existsSync(fullPath)).toBe(true);
     });
   });
+
+  it('configures GitHub repositoryUrl for all 17 apps', () => {
+    const apps = JSON.parse(fs.readFileSync(publicAppsJson, 'utf8'));
+    const expectedRepos: Record<string, string> = {
+      'maths-quest': 'https://github.com/victorunique/maths_quest',
+      xherbert: 'https://github.com/victorunique/herbert',
+      'block-craft': 'https://github.com/victorunique/block_craft',
+      'sky-scape': 'https://github.com/victorunique/sky_scape',
+      talkdrill: 'https://github.com/victorunique/talkdrill',
+      'type-orbit': 'https://github.com/victorunique/type-orbit',
+      'party-nest': 'https://github.com/victorunique/party-nest',
+      metronome: 'https://github.com/victorunique/metronome',
+    };
+
+    apps.forEach((app: { id: string; repositoryUrl?: string }) => {
+      expect(app.repositoryUrl).toBeDefined();
+      expect(app.repositoryUrl).toMatch(/^https:\/\/github\.com\/victorunique\/.+$/);
+      if (expectedRepos[app.id]) {
+        expect(app.repositoryUrl).toBe(expectedRepos[app.id]);
+      }
+    });
+  });
 });
 

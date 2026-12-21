@@ -13,6 +13,7 @@ const mockCatalog: CognitiveApp[] = [
     id: 'sudoku',
     name: 'Sudoku',
     subdomain: 'https://victorunique.github.io/sudoku',
+    repositoryUrl: 'https://github.com/victorunique/sudoku',
     icon: '/icons/sudoku.png',
     shortDescription: 'Classic number puzzle.',
     longDescription: 'Logical deduction workout.',
@@ -52,8 +53,8 @@ describe('AppDetailView Scroll Behavior', () => {
     scrollToMock.mockClear();
   });
 
-  it('scrolls to the top and shows the catalog update date when an app detail page is loaded', () => {
-    const { getByText } = render(
+  it('scrolls to the top and shows the catalog update date and specs when an app detail page is loaded', () => {
+    const { getByText, queryByText, getByRole } = render(
       <HelmetProvider>
         <MemoryRouter initialEntries={['/apps/sudoku']}>
           <Routes>
@@ -73,6 +74,14 @@ describe('AppDetailView Scroll Behavior', () => {
     );
 
     expect(scrollToMock).toHaveBeenCalledWith(0, 0);
-    expect(getByText('Last Updated: May 2026')).toBeDefined();
+    expect(getByText('Last Updated: 20 May 2026')).toBeDefined();
+    expect(queryByText('Infrastructure')).toBeNull();
+    expect(queryByText('Independent Subdomain Redirect')).toBeNull();
+    expect(getByRole('link', { name: /Launch App/i }).getAttribute('href')).toBe(
+      'https://victorunique.github.io/sudoku'
+    );
+    expect(getByRole('link', { name: /GitHub Repository/i }).getAttribute('href')).toBe(
+      'https://github.com/victorunique/sudoku'
+    );
   });
 });

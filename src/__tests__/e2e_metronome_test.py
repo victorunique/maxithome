@@ -78,7 +78,7 @@ def test_metronome():
         expect(page).to_have_url(f"{BASE_URL}/apps/metronome")
         expect(page.get_by_role("heading", name="Metronome", exact=True)).to_be_visible()
         expect(page).to_have_title("Metronome | MindFlex Cognitive Apps")
-        expect(page.get_by_text("Last Updated: November 2026", exact=True)).to_be_visible()
+        expect(page.get_by_text("Last Updated: 8 December 2026", exact=True)).to_be_visible()
         expect(page.get_by_role("heading", name="How to Play & Use", exact=True)).to_be_visible()
         expect(page.get_by_text("Keep the page visible while practising", exact=False)).to_be_visible()
         verify_launch(page.locator(f'a[href="{LAUNCH_URL}"]'))
