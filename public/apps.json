@@ -212,7 +212,7 @@
     "featured": true,
     "new": true,
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-24T04:00:00Z",
     "tags": {
       "type": ["Tool"],
       "skills": [],
@@ -236,7 +236,7 @@
     "featured": true,
     "new": false,
     "createdAt": "2025-03-01",
-    "updatedAt": "2026-12-03",
+    "updatedAt": "2026-12-24T01:00:00Z",
     "tags": {
       "type": ["Game", "Learning"],
       "skills": ["Mathematics", "Processing Speed"],
@@ -261,7 +261,7 @@
     "featured": true,
     "new": true,
     "createdAt": "2025-04-10",
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-24T05:00:00Z",
     "tags": {
       "type": ["Game", "Learning"],
       "skills": ["Logic", "Reasoning", "Spatial", "Executive Function", "Creativity"],
@@ -309,7 +309,7 @@
     "featured": true,
     "new": true,
     "createdAt": "2026-07-18",
-    "updatedAt": "2026-12-03",
+    "updatedAt": "2026-12-24T02:00:00Z",
     "tags": {
       "type": ["Game"],
       "skills": ["Spatial", "Focus", "Attention", "Decision Making"],
@@ -333,7 +333,7 @@
     "featured": true,
     "new": true,
     "createdAt": "2026-10-06",
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-24T03:00:00Z",
     "tags": {
       "type": ["Tool", "Learning"],
       "skills": ["Language", "Memory", "Focus"],

@@ -42,10 +42,12 @@ describe('apps.json schema and content validation', () => {
     expect(ids).not.toContain('chess');
     expect(ids).not.toContain('match-3');
     expect(ids).not.toContain('uno');
-    expect(ids.slice(0, 14)).toEqual([
-      'prism-rally', 'orchard-chimes', 'word-glimpse', 'chess-nook', 'jolly-blocks', 'gomoku-arena',
-      'comet-sudoku', 'family-roots',
-      'xherbert', 'talkdrill', 'type-orbit', 'clip-bridge', 'party-nest', 'metronome',
+    expect(ids).toEqual([
+      'xherbert', 'clip-bridge', 'talkdrill', 'sky-scape', 'maths-quest',
+      'prism-rally', 'orchard-chimes', 'word-glimpse',
+      'chess-nook', 'jolly-blocks', 'gomoku-arena', 'comet-sudoku',
+      'family-roots', 'type-orbit', 'party-nest', 'metronome',
+      'block-craft',
     ]);
   });
 
