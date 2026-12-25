@@ -57,7 +57,7 @@ export const ScreenshotCarousel: React.FC<ScreenshotCarouselProps> = ({
           >
             {/* Standard fallback container and beautiful gradient text overlay */}
             <div className="absolute inset-0 bg-gradient-to-tr from-warm-accent-light/10 to-indigo-500/10 dark:from-warm-accent-dark/5 dark:to-indigo-500/5 flex items-center justify-center text-warm-muted-light/30 dark:text-warm-muted-dark/20 font-bold select-none text-2xl">
-              {appName} Mockup Preview
+              {appName} Preview
             </div>
             
             {/* The actual image */}

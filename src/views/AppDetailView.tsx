@@ -167,7 +167,7 @@ export const AppDetailView: React.FC<AppDetailViewProps> = ({
           <div className="lg:col-span-2 space-y-8">
             {/* Screenshot Carousel */}
             <div className="bg-warm-surface-light/40 dark:bg-warm-surface-dark/40 border border-warm-border-light/40 dark:border-warm-border-dark/40 rounded-3xl p-6">
-              <h2 className="text-xl font-bold mb-4">Visual Mockup Interface</h2>
+              <h2 className="text-xl font-bold mb-4">Screenshots</h2>
               <ScreenshotCarousel screenshots={app.screenshots} appName={app.name} />
             </div>
 

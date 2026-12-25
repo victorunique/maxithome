@@ -348,7 +348,7 @@ describe('apps.json schema and content validation', () => {
     });
   });
 
-  it('should contain the talkdrill app with correct metadata', () => {
+  it('should contain the talkdrill app with correct metadata and existing screenshot files', () => {
     const apps = JSON.parse(fs.readFileSync(publicAppsJson, 'utf8'));
     const talkdrill = apps.find((app: any) => app.id === 'talkdrill');
     expect(talkdrill).toBeDefined();
@@ -359,6 +359,26 @@ describe('apps.json schema and content validation', () => {
     expect(talkdrill.tags.skills).toContain('Memory');
     expect(talkdrill.tags.type).toContain('Tool');
     expect(talkdrill.tags.type).toContain('Learning');
+    expect(talkdrill.screenshots).toEqual([
+      '/screenshots/talkdrill-1.png',
+      '/screenshots/talkdrill-2.png',
+      '/screenshots/talkdrill-3.png',
+    ]);
+    for (const asset of [talkdrill.icon, ...talkdrill.screenshots]) {
+      expect(fs.statSync(path.join(rootDir, 'public', asset)).size).toBeGreaterThan(0);
+    }
+  });
+
+  it('should have existing non-empty screenshot files for every app in apps.json', () => {
+    const apps = JSON.parse(fs.readFileSync(publicAppsJson, 'utf8'));
+    for (const app of apps) {
+      expect(app.screenshots.length).toBeGreaterThan(0);
+      for (const relPath of app.screenshots) {
+        const fullPath = path.join(rootDir, 'public', relPath);
+        expect(fs.existsSync(fullPath), `Missing screenshot ${relPath} for ${app.id}`).toBe(true);
+        expect(fs.statSync(fullPath).size, `Empty screenshot ${relPath} for ${app.id}`).toBeGreaterThan(0);
+      }
+    }
   });
 
   it('should contain the xherbert app with updated metadata and existing screenshot files', () => {

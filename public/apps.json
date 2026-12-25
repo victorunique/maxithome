@@ -328,7 +328,8 @@
     "howToUse": "1. Import foreign sentences or draft your source text to generate idiomatic spoken translations.\n2. Play native reference audio with pitch-preserving variable speeds (0.5x-1.5x) or precise A-B segment loops.\n3. Shadow aloud and tap Spacebar (or the mobile touch capsule) to register repetitions (+1) with real-time Zheng tally progress toward 300-500 rep milestones.\n4. Use hotkey lookups for instant dictionary definitions, or export clean 60/100-grid sheets for offline paper practice.",
     "screenshots": [
       "/screenshots/talkdrill-1.png",
-      "/screenshots/talkdrill-2.png"
+      "/screenshots/talkdrill-2.png",
+      "/screenshots/talkdrill-3.png"
     ],
     "featured": true,
     "new": true,
