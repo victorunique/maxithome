@@ -151,6 +151,14 @@ The three 1600×900 screenshots were captured from the live game on 2026-12-20.
 They show a Quick Play turn with a blue 4 on the table, the home screen and
 the first matching exercise in How to Play.
 
+[ListCub](https://list.maxithome.com/) requires a shared family passcode. Its
+[source repository](https://github.com/victorunique/list-cub) includes
+self-hosting instructions on Cloudflare Workers and D1 and the original
+`public/listcub.svg` icon. The three 1600×900 screenshots were captured locally
+on 2026-12-27 with fictional family shopping data showing the Weekly Shop list
+with a partial purchase and unavailable remainder, the Finish Shopping preview,
+and the multi-language batch quick-add preview.
+
 ---
 
 ## 7. Deployment Instructions

@@ -1,5 +1,30 @@
 [
   {
+    "id": "list-cub",
+    "name": "ListCub",
+    "subdomain": "https://list.maxithome.com/",
+    "repositoryUrl": "https://github.com/victorunique/list-cub",
+    "icon": "/icons/list-cub.svg",
+    "shortDescription": "A shared family shopping list for quick entry and one-handed shop check-offs. Passcode required.",
+    "longDescription": "ListCub lets a family jot down what to buy at any moment, tick items off one-handed in the shop, and leave only what is still needed when walking out. Paste or dictate several items at once across languages, attach compressed reference photos so everyone grabs the right brand, and track exact partial purchases such as 2 of 3 cartons of milk while marking the rest unavailable.\n\nWhen you leave the shop, Finish Shopping removes completed items in one step and carries over exact remaining quantities. Lists sync automatically across family devices, continue working offline with local caching and conflict handling, and support configurable retention periods plus JSON export and import.\n\nThe linked instance is a private family workspace protected by a shared passcode. To run your own instance on Cloudflare Workers and D1, follow the self-hosting guide in the open-source GitHub repository.",
+    "howToUse": "1. Open your family instance and unlock it with the shared family passcode. Visitors without access can follow the GitHub repository guide to deploy their own instance.\n2. Create a list or pick an existing one, then add items one by one or paste a multi-item list with quantities and units.\n3. Tap an item name to add notes, target quantities, units, or a reference photo for easy recognition in the aisle.\n4. In the shop, tap the left circle to tick an item off, or tap its quantity to record a partial purchase and mark any remainder unavailable.\n5. When you finish shopping, select Finish Shopping to review what will be cleared and keep only the remaining items for next time.",
+    "screenshots": [
+      "/screenshots/list-cub-1.png",
+      "/screenshots/list-cub-2.png",
+      "/screenshots/list-cub-3.png"
+    ],
+    "featured": true,
+    "new": true,
+    "createdAt": "2026-12-27",
+    "updatedAt": "2026-12-23",
+    "tags": {
+      "type": ["Tool"],
+      "skills": ["Executive Function"],
+      "difficulty": ["Beginner"],
+      "age": ["8+", "12+", "Adult", "Senior Friendly"]
+    }
+  },
+  {
     "id": "prism-rally",
     "name": "Prism Rally",
     "subdomain": "https://prism-rally.maxithome.com/",

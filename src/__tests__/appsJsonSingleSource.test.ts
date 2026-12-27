@@ -32,7 +32,7 @@ describe('apps.json schema and content validation', () => {
   it('lists the portfolio apps first when sorted by recent updates', () => {
     const apps = JSON.parse(fs.readFileSync(publicAppsJson, 'utf8'));
     const ids = sortCatalog(apps, 'date-newest').map(app => app.id);
-    expect(ids).toHaveLength(17);
+    expect(ids).toHaveLength(18);
     expect(ids).not.toContain('jigsaw');
     expect(ids).not.toContain('flashlearn');
     expect(ids).not.toContain('land-of-endless-stories');
@@ -44,11 +44,43 @@ describe('apps.json schema and content validation', () => {
     expect(ids).not.toContain('uno');
     expect(ids).toEqual([
       'xherbert', 'clip-bridge', 'talkdrill', 'sky-scape', 'maths-quest',
-      'prism-rally', 'orchard-chimes', 'word-glimpse',
+      'list-cub', 'prism-rally', 'orchard-chimes', 'word-glimpse',
       'chess-nook', 'jolly-blocks', 'gomoku-arena', 'comet-sudoku',
       'family-roots', 'type-orbit', 'party-nest', 'metronome',
       'block-craft',
     ]);
+  });
+
+  it('lists ListCub once with passcode notice, repository, tags, and local previews', () => {
+    const apps = JSON.parse(fs.readFileSync(publicAppsJson, 'utf8'));
+    const entries = apps.filter((app: { id: string }) => app.id === 'list-cub');
+    expect(entries).toHaveLength(1);
+    const [listCub] = entries;
+    expect(listCub).toMatchObject({
+      id: 'list-cub',
+      name: 'ListCub',
+      subdomain: 'https://list.maxithome.com/',
+      repositoryUrl: 'https://github.com/victorunique/list-cub',
+      featured: true,
+      new: true,
+      icon: '/icons/list-cub.svg',
+      screenshots: [
+        '/screenshots/list-cub-1.png',
+        '/screenshots/list-cub-2.png',
+        '/screenshots/list-cub-3.png',
+      ],
+      tags: {
+        type: ['Tool'],
+        skills: ['Executive Function'],
+        difficulty: ['Beginner'],
+        age: ['8+', '12+', 'Adult', 'Senior Friendly'],
+      },
+    });
+    expect(listCub.shortDescription).toMatch(/passcode/i);
+    expect(listCub.howToUse.split('\n')).toHaveLength(5);
+    for (const asset of [listCub.icon, ...listCub.screenshots]) {
+      expect(fs.statSync(path.join(rootDir, 'public', asset)).size).toBeGreaterThan(0);
+    }
   });
 
   it('replaces Uno with one Prism Rally entry and local previews', () => {
@@ -469,7 +501,7 @@ describe('apps.json schema and content validation', () => {
     });
   });
 
-  it('configures GitHub repositoryUrl for all 17 apps', () => {
+  it('configures GitHub repositoryUrl for all 18 apps', () => {
     const apps = JSON.parse(fs.readFileSync(publicAppsJson, 'utf8'));
     const expectedRepos: Record<string, string> = {
       'maths-quest': 'https://github.com/victorunique/maths_quest',

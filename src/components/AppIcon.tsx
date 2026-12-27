@@ -13,6 +13,7 @@ const IMAGE_ICONS = new Map([
   ['family-roots', 'family-roots.svg'],
   ['gomoku-arena', 'gomoku-arena.svg'],
   ['jolly-blocks', 'jolly-blocks.png'],
+  ['list-cub', 'list-cub.svg'],
   ['orchard-chimes', 'orchard-chimes.png'],
   ['prism-rally', 'prism-rally.svg'],
   ['word-glimpse', 'word-glimpse.svg'],
