@@ -77,6 +77,8 @@ describe('apps.json schema and content validation', () => {
       },
     });
     expect(listCub.shortDescription).toMatch(/passcode/i);
+    expect(listCub.longDescription).toMatch(/voice notes/i);
+    expect(listCub.longDescription).toMatch(/Sync/);
     expect(listCub.howToUse.split('\n')).toHaveLength(5);
     for (const asset of [listCub.icon, ...listCub.screenshots]) {
       expect(fs.statSync(path.join(rootDir, 'public', asset)).size).toBeGreaterThan(0);
